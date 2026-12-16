@@ -1,468 +1,6 @@
 {
-  "last_checked": "2026-12-15T13:35:11.208870+00:00",
+  "last_checked": "2026-12-16T08:16:50.854027+00:00",
   "jobs": [
-    {
-      "external_id": "6005016612",
-      "company": "EY",
-      "title": "Senior Staff Accountant- Financial Services Organizations - Audit- Assurance",
-      "location": "Toronto, Ontario",
-      "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. The opportunity From small businesses to some of the world’s best-known brands, our clients count on reliable financial statements, information and processes to inform their ongoing strategies. More than ever, business is about interpreting and reacting to complex da…",
-      "url": "https://www.adzuna.ca/details/6005016612?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-15T07:54:55Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "reliability",
-      "search_type": "keyword",
-      "searched_target": null,
-      "target_company": true,
-      "target_fit": 9.2,
-      "target_category": "Distributor + Service",
-      "target_equipment": [
-        "compressor"
-      ],
-      "score": 5.4,
-      "matched_keywords": [
-        "compressor",
-        "distributor",
-        "Offering 4.9/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.9/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.00",
-        "TF-IDF technical 0.01"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0107,
-      "key": "Adzuna:6005016612",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6004341269",
-      "company": "Hydro One Networks Inc",
-      "title": "Director Strategic Project Delivery",
-      "location": "Toronto, Ontario",
-      "description": "Director of Strategic Projects is an exciting opportunity to shape and lead the energy transition which underpins Ontario's rapid electrification, economic growth, and the transformation of the provincial electricity system. Come and join Hydro One to support our growth by building and leading high-performance teams across the province. Using innovative collaboration models, you will align cross party interests to achieve industry leading project outcomes. You will have a track record of exceli…",
-      "url": "https://www.adzuna.ca/details/6004341269?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-14T19:45:25Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Hydro Inc.",
-      "search_type": "target_company",
-      "searched_target": "Hydro Inc.",
-      "target_company": true,
-      "target_fit": 9.1,
-      "target_category": "Pump Aftermarket / Service",
-      "target_equipment": [
-        "pump",
-        "repair",
-        "reliability"
-      ],
-      "score": 5.3,
-      "matched_keywords": [
-        "pump",
-        "reliability",
-        "aftermarket",
-        "Offering 4.4/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.5/5",
-        "TF-IDF career 0.02",
-        "TF-IDF role 0.01"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0127,
-      "key": "Adzuna:6004341269",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6004341271",
-      "company": "Hydro One Networks Inc",
-      "title": "Facility Programs Officer",
-      "location": "Markham, York region",
-      "description": "52411 - Markham - Rotation 12 Months Hiring salary range: $4,102.00 - $5,508.00 / Bi-weekly Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional customer se…",
-      "url": "https://www.adzuna.ca/details/6004341271?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-14T19:45:25Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Hydro Inc.",
-      "search_type": "target_company",
-      "searched_target": "Hydro Inc.",
-      "target_company": true,
-      "target_fit": 9.1,
-      "target_category": "Pump Aftermarket / Service",
-      "target_equipment": [
-        "pump",
-        "repair",
-        "reliability"
-      ],
-      "score": 5.3,
-      "matched_keywords": [
-        "pump",
-        "reliability",
-        "aftermarket",
-        "Offering 4.4/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.5/5",
-        "TF-IDF career 0.02",
-        "TF-IDF role 0.01"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0132,
-      "key": "Adzuna:6004341271",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6004341260",
-      "company": "Hydro One Networks Inc",
-      "title": "Labour Relations Consultant",
-      "location": "Toronto, Ontario",
-      "description": "52416 - Toronto - Regular . Hiring Salary Range : $89,250.00-115,500.00 / year Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional customer service and ens…",
-      "url": "https://www.adzuna.ca/details/6004341260?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-14T19:45:25Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Hydro Inc.",
-      "search_type": "target_company",
-      "searched_target": "Hydro Inc.",
-      "target_company": true,
-      "target_fit": 9.1,
-      "target_category": "Pump Aftermarket / Service",
-      "target_equipment": [
-        "pump",
-        "repair",
-        "reliability"
-      ],
-      "score": 5.3,
-      "matched_keywords": [
-        "pump",
-        "reliability",
-        "aftermarket",
-        "Offering 4.4/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.5/5",
-        "TF-IDF career 0.02",
-        "TF-IDF role 0.01"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0139,
-      "key": "Adzuna:6004341260",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6004341272",
-      "company": "Hydro One Networks Inc",
-      "title": "Sr Financial Advr - Fin Plan",
-      "location": "Toronto, Ontario",
-      "description": "52451 - Toronto - Rotation 18 Months Hiring Salary Range : $85,000.00-110,000.00 / year Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional customer servic…",
-      "url": "https://www.adzuna.ca/details/6004341272?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-14T19:45:25Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Hydro Inc.",
-      "search_type": "target_company",
-      "searched_target": "Hydro Inc.",
-      "target_company": true,
-      "target_fit": 9.1,
-      "target_category": "Pump Aftermarket / Service",
-      "target_equipment": [
-        "pump",
-        "repair",
-        "reliability"
-      ],
-      "score": 5.3,
-      "matched_keywords": [
-        "pump",
-        "reliability",
-        "aftermarket",
-        "Offering 4.4/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.5/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.01"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0125,
-      "key": "Adzuna:6004341272",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6004341266",
-      "company": "Hydro One Networks Inc",
-      "title": "Sr. Network Mgmt Engineer",
-      "location": "Toronto, Ontario",
-      "description": "52454 - Toronto - Regular Hiring salary range: $4,374.92 - $$6,249.88 / Bi-weekly Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional customer service and …",
-      "url": "https://www.adzuna.ca/details/6004341266?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-14T19:45:25Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Hydro Inc.",
-      "search_type": "target_company",
-      "searched_target": "Hydro Inc.",
-      "target_company": true,
-      "target_fit": 9.1,
-      "target_category": "Pump Aftermarket / Service",
-      "target_equipment": [
-        "pump",
-        "repair",
-        "reliability"
-      ],
-      "score": 5.3,
-      "matched_keywords": [
-        "pump",
-        "reliability",
-        "aftermarket",
-        "Offering 4.4/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.5/5",
-        "TF-IDF career 0.02",
-        "TF-IDF role 0.01"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0152,
-      "key": "Adzuna:6004341266",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6004341270",
-      "company": "Hydro One Networks Inc",
-      "title": "Station Services Support Clerk",
-      "location": "Burlington, Halton",
-      "description": "52442 - Burlington - Temporary - 12 Months Hiring salary range: $3,158.10 - $3,359.66 / bi-weekly Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional custo…",
-      "url": "https://www.adzuna.ca/details/6004341270?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-14T19:45:25Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Hydro Inc.",
-      "search_type": "target_company",
-      "searched_target": "Hydro Inc.",
-      "target_company": true,
-      "target_fit": 9.1,
-      "target_category": "Pump Aftermarket / Service",
-      "target_equipment": [
-        "pump",
-        "repair",
-        "reliability"
-      ],
-      "score": 5.3,
-      "matched_keywords": [
-        "pump",
-        "reliability",
-        "aftermarket",
-        "Offering 4.4/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.5/5",
-        "TF-IDF career 0.02",
-        "TF-IDF role 0.01"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0134,
-      "key": "Adzuna:6004341270",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6003903515",
-      "company": "Armstrong Fluid Technology",
-      "title": "CNC Machinist",
-      "location": "Toronto, Ontario",
-      "description": "Job Description Job Description Imagine working at the forefront of innovation in fluid-flow technology, with over 1400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As a member of our team, you'll dive …",
-      "url": "https://www.adzuna.ca/details/6003903515?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-14T11:46:22Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.00",
-        "TF-IDF role 0.01",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0027,
-      "key": "Adzuna:6003903515",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6004911637",
-      "company": "Armstrong Fluid Technology",
-      "title": "HR Generalist",
-      "location": "Toronto, Ontario",
-      "description": "Job Description Job Description At Armstrong Fluid Technology, we are at the forefront of innovation in fluid-flow technology. With more than 1,400 colleagues worldwide, eight manufacturing facilities, and operations spanning four continents, we are committed to engineering smarter solutions that improve building performance and help safeguard our planet. We are looking for an experienced HR Generalist to partner with leaders across our organization and support business objectives through effec…",
-      "url": "https://www.adzuna.ca/details/6004911637?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-15T05:43:40Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "product support sales",
-      "search_type": "keyword",
-      "searched_target": null,
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.01",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0063,
-      "key": "Adzuna:6004911637",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6003196174",
-      "company": "Armstrong Fluid Technology",
-      "title": "Head, Learning & Development",
-      "location": "Toronto, Ontario",
-      "description": "Job Description Job Description Imagine working at the forefront of innovation in fluid-flow technology, with over 1,600 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. The Head, Learning & Development lea…",
-      "url": "https://www.adzuna.ca/details/6003196174?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-13T23:40:26Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.01",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0077,
-      "key": "Adzuna:6003196174",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6003900997",
-      "company": "Armstrong Fluid Technology",
-      "title": "Product Specialist",
-      "location": "Toronto, Ontario",
-      "description": "Job Description Job Description Imagine working at the forefront of innovation in fluid-flow technology, with over 1,400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As part of our team, you'll be immer…",
-      "url": "https://www.adzuna.ca/details/6003900997?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-14T11:41:21Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.00",
-        "TF-IDF role 0.05",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0101,
-      "key": "Adzuna:6003900997",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6003676093",
-      "company": "Schaeffler",
-      "title": "Single-function Grinding Operator (Segment 1; Aerospace)",
-      "location": "Stratford, Perth region",
-      "description": "Are you looking for a dynamic, team-based company with opportunity for development? If so, look no further! Schaeffler Aerospace Canada Inc. is growing in leaps and bounds and is looking to add to its team of great, full-time employees. Schaeffler is a dynamic global technology company, and its success has been a result of its entrepreneurial spirit and long history of private ownership. Does that sound interesting to you? As a partner to all of the major automobile manufacturers, as well as ke…",
-      "url": "https://www.adzuna.ca/details/6003676093?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-14T07:54:31Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Schaeffler",
-      "search_type": "target_company",
-      "searched_target": "Schaeffler",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM + Reliability",
-      "target_equipment": [
-        "bearing",
-        "condition monitoring",
-        "rotating equipment"
-      ],
-      "score": 4.4,
-      "matched_keywords": [
-        "rotating equipment",
-        "condition monitoring",
-        "reliability",
-        "bearing",
-        "Offering 5.0/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 4.0/5",
-        "TF-IDF career 0.02"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0178,
-      "key": "Adzuna:6003676093",
-      "first_seen": "2026-12-15T13:35:11.208870+00:00",
-      "is_new": true
-    },
     {
       "external_id": "5999388811",
       "company": "Toromont Cat",
@@ -497,7 +35,7 @@
         "TF-IDF x0.85"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0433,
+      "tfidf_similarity": 0.0435,
       "key": "Adzuna:5999388811",
       "first_seen": "2026-12-12T08:59:38.444031+00:00",
       "is_new": false
@@ -536,7 +74,7 @@
         "TF-IDF x0.85"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0416,
+      "tfidf_similarity": 0.0418,
       "key": "Adzuna:5990952931",
       "first_seen": "2026-12-06T23:45:21.665779+00:00",
       "is_new": false
@@ -576,7 +114,7 @@
         "Offering 5.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0642,
+      "tfidf_similarity": 0.0644,
       "key": "Adzuna:5832067424",
       "first_seen": "2026-11-20T00:01:57.781602+00:00",
       "is_new": false
@@ -615,7 +153,7 @@
         "industrial service"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0306,
+      "tfidf_similarity": 0.0307,
       "key": "Adzuna:5944360131",
       "first_seen": "2026-10-29T22:12:55.948355+00:00",
       "is_new": false
@@ -656,7 +194,7 @@
         "mro"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0268,
+      "tfidf_similarity": 0.0269,
       "key": "Adzuna:5970271959",
       "first_seen": "2026-11-18T23:42:50.352934+00:00",
       "is_new": false
@@ -696,7 +234,7 @@
         "aftermarket"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0453,
+      "tfidf_similarity": 0.0452,
       "key": "Adzuna:5961441495",
       "first_seen": "2026-11-12T22:59:03.214497+00:00",
       "is_new": false
@@ -736,7 +274,7 @@
         "aftermarket"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0453,
+      "tfidf_similarity": 0.0452,
       "key": "Adzuna:5961441488",
       "first_seen": "2026-11-12T22:59:03.214497+00:00",
       "is_new": false
@@ -776,7 +314,7 @@
         "aftermarket"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0453,
+      "tfidf_similarity": 0.0452,
       "key": "Adzuna:5961441489",
       "first_seen": "2026-11-12T22:59:03.214497+00:00",
       "is_new": false
@@ -817,7 +355,7 @@
         "Offering adjusted 4.2/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0537,
+      "tfidf_similarity": 0.0539,
       "key": "Adzuna:6000295120",
       "first_seen": "2026-12-12T08:59:38.444031+00:00",
       "is_new": false
@@ -855,7 +393,7 @@
         "TF-IDF x0.80"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0173,
+      "tfidf_similarity": 0.0172,
       "key": "Adzuna:5885845311",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -895,7 +433,7 @@
         "pumps"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0527,
+      "tfidf_similarity": 0.053,
       "key": "Adzuna:5995847532",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -934,7 +472,7 @@
         "Offering 4.7/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0438,
+      "tfidf_similarity": 0.0436,
       "key": "Adzuna:5962886042",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -973,7 +511,7 @@
         "TF-IDF x0.80"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0269,
+      "tfidf_similarity": 0.0271,
       "key": "Adzuna:5948986529",
       "first_seen": "2026-11-01T21:29:58.421730+00:00",
       "is_new": false
@@ -1051,7 +589,7 @@
         "TF-IDF role 0.08"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0282,
+      "tfidf_similarity": 0.0283,
       "key": "Adzuna:5999394863",
       "first_seen": "2026-12-12T08:59:38.444031+00:00",
       "is_new": false
@@ -1127,7 +665,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0132,
+      "tfidf_similarity": 0.0131,
       "key": "Adzuna:5823490937",
       "first_seen": "2026-10-13T22:06:17.511590+00:00",
       "is_new": false
@@ -1165,7 +703,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0132,
+      "tfidf_similarity": 0.0131,
       "key": "Adzuna:5822089738",
       "first_seen": "2026-10-13T22:06:17.511590+00:00",
       "is_new": false
@@ -1245,7 +783,7 @@
         "Offering 4.7/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0227,
+      "tfidf_similarity": 0.0228,
       "key": "Adzuna:5974049666",
       "first_seen": "2026-11-21T22:36:53.501602+00:00",
       "is_new": false
@@ -1323,48 +861,9 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0294,
+      "tfidf_similarity": 0.0296,
       "key": "Adzuna:5980690473",
       "first_seen": "2026-11-28T00:51:51.036879+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5993849596",
-      "company": "Hydro One Networks Inc",
-      "title": "FLM - Field Technical Services",
-      "location": "Newmarket, York region",
-      "description": "52363 - Newmarket - Rotation - 24 Months Hiring salary range: $4,374.92 - $6,249.88 / Bi-weekly Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional custome…",
-      "url": "https://www.adzuna.ca/details/5993849596?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-07T19:43:28Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Hydro Inc.",
-      "search_type": "target_company",
-      "searched_target": "Hydro Inc.",
-      "target_company": true,
-      "target_fit": 9.1,
-      "target_category": "Pump Aftermarket / Service",
-      "target_equipment": [
-        "pump",
-        "repair",
-        "reliability"
-      ],
-      "score": 5.4,
-      "matched_keywords": [
-        "pump",
-        "reliability",
-        "technical service",
-        "aftermarket",
-        "Offering 4.7/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.7/5",
-        "TF-IDF career 0.02"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0193,
-      "key": "Adzuna:5993849596",
-      "first_seen": "2026-12-08T05:55:15.122893+00:00",
       "is_new": false
     },
     {
@@ -1401,7 +900,7 @@
         "Offering 4.7/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0471,
+      "tfidf_similarity": 0.0469,
       "key": "Adzuna:5995837157",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -1440,7 +939,7 @@
         "TF-IDF role 0.06"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0229,
+      "tfidf_similarity": 0.023,
       "key": "Adzuna:5995853109",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -1518,7 +1017,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.019,
+      "tfidf_similarity": 0.0191,
       "key": "Adzuna:5954049356",
       "first_seen": "2026-11-05T23:02:15.831442+00:00",
       "is_new": false
@@ -1596,7 +1095,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0193,
+      "tfidf_similarity": 0.0195,
       "key": "Adzuna:5982533451",
       "first_seen": "2026-12-01T08:10:15.905201+00:00",
       "is_new": false
@@ -1635,7 +1134,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0351,
+      "tfidf_similarity": 0.0354,
       "key": "Adzuna:5979411893",
       "first_seen": "2026-11-27T01:17:37.603587+00:00",
       "is_new": false
@@ -1674,7 +1173,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0351,
+      "tfidf_similarity": 0.0354,
       "key": "Adzuna:5978183248",
       "first_seen": "2026-11-26T01:20:11.157738+00:00",
       "is_new": false
@@ -1713,7 +1212,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0329,
+      "tfidf_similarity": 0.0332,
       "key": "Adzuna:5940272002",
       "first_seen": "2026-10-24T19:59:15.747114+00:00",
       "is_new": false
@@ -1752,7 +1251,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0161,
+      "tfidf_similarity": 0.0162,
       "key": "Adzuna:5979388124",
       "first_seen": "2026-11-27T01:17:37.603587+00:00",
       "is_new": false
@@ -1791,9 +1290,48 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0261,
+      "tfidf_similarity": 0.0263,
       "key": "Adzuna:5983276042",
       "first_seen": "2026-12-01T08:10:15.905201+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6004341269",
+      "company": "Hydro One Networks Inc",
+      "title": "Director Strategic Project Delivery",
+      "location": "Toronto, Ontario",
+      "description": "Director of Strategic Projects is an exciting opportunity to shape and lead the energy transition which underpins Ontario's rapid electrification, economic growth, and the transformation of the provincial electricity system. Come and join Hydro One to support our growth by building and leading high-performance teams across the province. Using innovative collaboration models, you will align cross party interests to achieve industry leading project outcomes. You will have a track record of exceli…",
+      "url": "https://www.adzuna.ca/details/6004341269?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-14T19:45:25Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Hydro Inc.",
+      "search_type": "target_company",
+      "searched_target": "Hydro Inc.",
+      "target_company": true,
+      "target_fit": 9.1,
+      "target_category": "Pump Aftermarket / Service",
+      "target_equipment": [
+        "pump",
+        "repair",
+        "reliability"
+      ],
+      "score": 5.3,
+      "matched_keywords": [
+        "pump",
+        "reliability",
+        "aftermarket",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.01"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.013,
+      "key": "Adzuna:6004341269",
+      "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
     },
     {
@@ -1833,6 +1371,123 @@
       "tfidf_similarity": 0.0081,
       "key": "Adzuna:5993849607",
       "first_seen": "2026-12-08T05:55:15.122893+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6004341271",
+      "company": "Hydro One Networks Inc",
+      "title": "Facility Programs Officer",
+      "location": "Markham, York region",
+      "description": "52411 - Markham - Rotation 12 Months Hiring salary range: $4,102.00 - $5,508.00 / Bi-weekly Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional customer se…",
+      "url": "https://www.adzuna.ca/details/6004341271?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-14T19:45:25Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Hydro Inc.",
+      "search_type": "target_company",
+      "searched_target": "Hydro Inc.",
+      "target_company": true,
+      "target_fit": 9.1,
+      "target_category": "Pump Aftermarket / Service",
+      "target_equipment": [
+        "pump",
+        "repair",
+        "reliability"
+      ],
+      "score": 5.3,
+      "matched_keywords": [
+        "pump",
+        "reliability",
+        "aftermarket",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.01"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0131,
+      "key": "Adzuna:6004341271",
+      "first_seen": "2026-12-15T13:35:11.208870+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "5985456269",
+      "company": "Hydro One Networks Inc",
+      "title": "ITMC Telecommunications Eng/Off",
+      "location": "Toronto, Ontario",
+      "description": "52350 - Rexdale - Temporary 24 months Hiring salary range: $3,850.32 - $5,500.46 / Bi-weekly Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional customer s…",
+      "url": "https://www.adzuna.ca/details/5985456269?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-01T19:43:11Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Hydro Inc.",
+      "search_type": "target_company",
+      "searched_target": "Hydro Inc.",
+      "target_company": true,
+      "target_fit": 9.1,
+      "target_category": "Pump Aftermarket / Service",
+      "target_equipment": [
+        "pump",
+        "repair",
+        "reliability"
+      ],
+      "score": 5.3,
+      "matched_keywords": [
+        "pump",
+        "reliability",
+        "aftermarket",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.01"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0131,
+      "key": "Adzuna:5985456269",
+      "first_seen": "2026-12-16T08:16:50.854027+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6004341260",
+      "company": "Hydro One Networks Inc",
+      "title": "Labour Relations Consultant",
+      "location": "Toronto, Ontario",
+      "description": "52416 - Toronto - Regular . Hiring Salary Range : $89,250.00-115,500.00 / year Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional customer service and ens…",
+      "url": "https://www.adzuna.ca/details/6004341260?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-14T19:45:25Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Hydro Inc.",
+      "search_type": "target_company",
+      "searched_target": "Hydro Inc.",
+      "target_company": true,
+      "target_fit": 9.1,
+      "target_category": "Pump Aftermarket / Service",
+      "target_equipment": [
+        "pump",
+        "repair",
+        "reliability"
+      ],
+      "score": 5.3,
+      "matched_keywords": [
+        "pump",
+        "reliability",
+        "aftermarket",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.01"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0139,
+      "key": "Adzuna:6004341260",
+      "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
     },
     {
@@ -1953,6 +1608,45 @@
       "is_new": false
     },
     {
+      "external_id": "6004341272",
+      "company": "Hydro One Networks Inc",
+      "title": "Sr Financial Advr - Fin Plan",
+      "location": "Toronto, Ontario",
+      "description": "52451 - Toronto - Rotation 18 Months Hiring Salary Range : $85,000.00-110,000.00 / year Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional customer servic…",
+      "url": "https://www.adzuna.ca/details/6004341272?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-14T19:45:25Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Hydro Inc.",
+      "search_type": "target_company",
+      "searched_target": "Hydro Inc.",
+      "target_company": true,
+      "target_fit": 9.1,
+      "target_category": "Pump Aftermarket / Service",
+      "target_equipment": [
+        "pump",
+        "repair",
+        "reliability"
+      ],
+      "score": 5.3,
+      "matched_keywords": [
+        "pump",
+        "reliability",
+        "aftermarket",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.01",
+        "TF-IDF role 0.01"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0124,
+      "key": "Adzuna:6004341272",
+      "first_seen": "2026-12-15T13:35:11.208870+00:00",
+      "is_new": false
+    },
+    {
       "external_id": "5993849599",
       "company": "Hydro One Networks Inc",
       "title": "Sr. Manager, Real Estate Acquisitions",
@@ -1986,9 +1680,87 @@
         "TF-IDF role 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0143,
+      "tfidf_similarity": 0.0142,
       "key": "Adzuna:5993849599",
       "first_seen": "2026-12-08T05:55:15.122893+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6004341266",
+      "company": "Hydro One Networks Inc",
+      "title": "Sr. Network Mgmt Engineer",
+      "location": "Toronto, Ontario",
+      "description": "52454 - Toronto - Regular Hiring salary range: $4,374.92 - $$6,249.88 / Bi-weekly Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional customer service and …",
+      "url": "https://www.adzuna.ca/details/6004341266?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-14T19:45:25Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Hydro Inc.",
+      "search_type": "target_company",
+      "searched_target": "Hydro Inc.",
+      "target_company": true,
+      "target_fit": 9.1,
+      "target_category": "Pump Aftermarket / Service",
+      "target_equipment": [
+        "pump",
+        "repair",
+        "reliability"
+      ],
+      "score": 5.3,
+      "matched_keywords": [
+        "pump",
+        "reliability",
+        "aftermarket",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.01"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0151,
+      "key": "Adzuna:6004341266",
+      "first_seen": "2026-12-15T13:35:11.208870+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6004341270",
+      "company": "Hydro One Networks Inc",
+      "title": "Station Services Support Clerk",
+      "location": "Burlington, Halton",
+      "description": "52442 - Burlington - Temporary - 12 Months Hiring salary range: $3,158.10 - $3,359.66 / bi-weekly Hydro One is proud to be the largest electricity transmission and distribution provider in Ontario, serving nearly 1.5 million customers. We have a long history in the industry with our roots dating back over 110 years to 1906. Since then, we have worked to grow and evolve to meet the changing needs of our customers and communities across Ontario. Today, we’re focused on providing exceptional custo…",
+      "url": "https://www.adzuna.ca/details/6004341270?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-14T19:45:25Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Hydro Inc.",
+      "search_type": "target_company",
+      "searched_target": "Hydro Inc.",
+      "target_company": true,
+      "target_fit": 9.1,
+      "target_category": "Pump Aftermarket / Service",
+      "target_equipment": [
+        "pump",
+        "repair",
+        "reliability"
+      ],
+      "score": 5.3,
+      "matched_keywords": [
+        "pump",
+        "reliability",
+        "aftermarket",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.01"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0133,
+      "key": "Adzuna:6004341270",
+      "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
     },
     {
@@ -2064,7 +1836,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0209,
+      "tfidf_similarity": 0.0208,
       "key": "Adzuna:5986019980",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -2104,7 +1876,7 @@
         "TF-IDF role 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0134,
+      "tfidf_similarity": 0.0135,
       "key": "Adzuna:5970902927",
       "first_seen": "2026-11-20T00:01:57.781602+00:00",
       "is_new": false
@@ -2143,7 +1915,7 @@
         "TF-IDF x0.80"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0375,
+      "tfidf_similarity": 0.0374,
       "key": "Adzuna:5971470520",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -2184,7 +1956,7 @@
         "TF-IDF role 0.03"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0119,
+      "tfidf_similarity": 0.012,
       "key": "Adzuna:5991316344",
       "first_seen": "2026-12-05T23:37:54.384813+00:00",
       "is_new": false
@@ -2225,7 +1997,7 @@
         "TF-IDF role 0.03"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0116,
+      "tfidf_similarity": 0.0117,
       "key": "Adzuna:5956776971",
       "first_seen": "2026-11-07T21:14:14.117192+00:00",
       "is_new": false
@@ -2303,7 +2075,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0289,
+      "tfidf_similarity": 0.0287,
       "key": "Adzuna:5971470288",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -2342,7 +2114,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0282,
+      "tfidf_similarity": 0.028,
       "key": "Adzuna:5962881696",
       "first_seen": "2026-12-12T08:59:38.444031+00:00",
       "is_new": false
@@ -2381,7 +2153,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0274,
+      "tfidf_similarity": 0.0272,
       "key": "Adzuna:5986026266",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -2420,7 +2192,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0265,
+      "tfidf_similarity": 0.0263,
       "key": "Adzuna:5986003198",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -2498,7 +2270,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0275,
+      "tfidf_similarity": 0.0273,
       "key": "Adzuna:5995845412",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -2537,7 +2309,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0278,
+      "tfidf_similarity": 0.0277,
       "key": "Adzuna:5968883867",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -2576,7 +2348,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.026,
+      "tfidf_similarity": 0.0258,
       "key": "Adzuna:5986180329",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -2615,7 +2387,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0273,
+      "tfidf_similarity": 0.0271,
       "key": "Adzuna:5968978447",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -2654,7 +2426,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0189,
+      "tfidf_similarity": 0.0188,
       "key": "Adzuna:6001182880",
       "first_seen": "2026-12-13T07:12:43.171088+00:00",
       "is_new": false
@@ -2693,7 +2465,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0186,
+      "tfidf_similarity": 0.0185,
       "key": "Adzuna:6001182837",
       "first_seen": "2026-12-13T07:12:43.171088+00:00",
       "is_new": false
@@ -2732,7 +2504,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0188,
+      "tfidf_similarity": 0.0187,
       "key": "Adzuna:6001182835",
       "first_seen": "2026-12-13T07:12:43.171088+00:00",
       "is_new": false
@@ -2771,7 +2543,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0311,
+      "tfidf_similarity": 0.031,
       "key": "Adzuna:5976091937",
       "first_seen": "2026-11-24T03:37:55.500016+00:00",
       "is_new": false
@@ -2810,7 +2582,7 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0092,
+      "tfidf_similarity": 0.0093,
       "key": "Adzuna:5997831504",
       "first_seen": "2026-12-11T08:44:55.684713+00:00",
       "is_new": false
@@ -2966,7 +2738,7 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0124,
+      "tfidf_similarity": 0.0125,
       "key": "Adzuna:5999389205",
       "first_seen": "2026-12-12T08:59:38.444031+00:00",
       "is_new": false
@@ -3005,7 +2777,7 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0136,
+      "tfidf_similarity": 0.0137,
       "key": "Adzuna:5995855946",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -3161,7 +2933,7 @@
         "TF-IDF technical 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.021,
+      "tfidf_similarity": 0.0216,
       "key": "Adzuna:6002399560",
       "first_seen": "2026-12-14T07:17:11.555594+00:00",
       "is_new": false
@@ -3200,7 +2972,7 @@
         "TF-IDF technical 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.021,
+      "tfidf_similarity": 0.0216,
       "key": "Adzuna:5995849683",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -3239,7 +3011,7 @@
         "TF-IDF technical 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0214,
+      "tfidf_similarity": 0.022,
       "key": "Adzuna:5990951966",
       "first_seen": "2026-12-05T23:37:54.384813+00:00",
       "is_new": false
@@ -3356,7 +3128,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0169,
+      "tfidf_similarity": 0.017,
       "key": "Adzuna:5944333788",
       "first_seen": "2026-10-28T22:00:49.844171+00:00",
       "is_new": false
@@ -3473,7 +3245,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0156,
+      "tfidf_similarity": 0.0157,
       "key": "Adzuna:5972735209",
       "first_seen": "2026-11-21T22:36:53.501602+00:00",
       "is_new": false
@@ -3512,7 +3284,7 @@
         "TF-IDF career 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0138,
+      "tfidf_similarity": 0.0139,
       "key": "Adzuna:5986014501",
       "first_seen": "2026-12-03T19:09:52.407887+00:00",
       "is_new": false
@@ -3553,7 +3325,7 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0141,
+      "tfidf_similarity": 0.0139,
       "key": "Adzuna:5993849588",
       "first_seen": "2026-12-08T05:55:15.122893+00:00",
       "is_new": false
@@ -3594,9 +3366,47 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0146,
+      "tfidf_similarity": 0.0145,
       "key": "Adzuna:5993849606",
       "first_seen": "2026-12-08T05:55:15.122893+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6003903515",
+      "company": "Armstrong Fluid Technology",
+      "title": "CNC Machinist",
+      "location": "Toronto, Ontario",
+      "description": "Job Description Job Description Imagine working at the forefront of innovation in fluid-flow technology, with over 1400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As a member of our team, you'll dive …",
+      "url": "https://www.adzuna.ca/details/6003903515?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-14T11:46:22Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.00",
+        "TF-IDF role 0.00",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0027,
+      "key": "Adzuna:6003903515",
+      "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
     },
     {
@@ -3670,7 +3480,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0027,
+      "tfidf_similarity": 0.0026,
       "key": "Adzuna:5994784335",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -3866,6 +3676,82 @@
       "is_new": false
     },
     {
+      "external_id": "6004911637",
+      "company": "Armstrong Fluid Technology",
+      "title": "HR Generalist",
+      "location": "Toronto, Ontario",
+      "description": "Job Description Job Description At Armstrong Fluid Technology, we are at the forefront of innovation in fluid-flow technology. With more than 1,400 colleagues worldwide, eight manufacturing facilities, and operations spanning four continents, we are committed to engineering smarter solutions that improve building performance and help safeguard our planet. We are looking for an experienced HR Generalist to partner with leaders across our organization and support business objectives through effec…",
+      "url": "https://www.adzuna.ca/details/6004911637?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-15T05:43:40Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "product support sales",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.01",
+        "TF-IDF role 0.01",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0063,
+      "key": "Adzuna:6004911637",
+      "first_seen": "2026-12-15T13:35:11.208870+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6003196174",
+      "company": "Armstrong Fluid Technology",
+      "title": "Head, Learning & Development",
+      "location": "Toronto, Ontario",
+      "description": "Job Description Job Description Imagine working at the forefront of innovation in fluid-flow technology, with over 1,600 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. The Head, Learning & Development lea…",
+      "url": "https://www.adzuna.ca/details/6003196174?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-13T23:40:26Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.01",
+        "TF-IDF role 0.01",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0076,
+      "key": "Adzuna:6003196174",
+      "first_seen": "2026-12-15T13:35:11.208870+00:00",
+      "is_new": false
+    },
+    {
       "external_id": "5994784336",
       "company": "Armstrong Fluid Technology",
       "title": "Manager, IT Operations",
@@ -3901,6 +3787,44 @@
       "tfidf_similarity": 0.0068,
       "key": "Adzuna:5994784336",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6003900997",
+      "company": "Armstrong Fluid Technology",
+      "title": "Product Specialist",
+      "location": "Toronto, Ontario",
+      "description": "Job Description Job Description Imagine working at the forefront of innovation in fluid-flow technology, with over 1,400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As part of our team, you'll be immer…",
+      "url": "https://www.adzuna.ca/details/6003900997?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-14T11:41:21Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.00",
+        "TF-IDF role 0.05",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0102,
+      "key": "Adzuna:6003900997",
+      "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
     },
     {
@@ -3974,7 +3898,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0085,
+      "tfidf_similarity": 0.0086,
       "key": "Adzuna:5981844071",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -3985,7 +3909,7 @@
       "title": "Senior ERP LN Production Planning Analyst",
       "location": "Toronto, Ontario",
       "description": "Job Description Job Description Imagine working at the forefront of innovation in fluid-flow technology, with over 1,400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As part of our team, you'll be immer…",
-      "url": "https://www.adzuna.ca/land/ad/5988670280?se=fuePIo348RG3PfoSkuutvw&utm_medium=api&utm_source=6ca94df0&v=2ADD4EEB81E2199EF1C03CDC9C536D85BAB5B8A8",
+      "url": "https://www.adzuna.ca/details/5988670280?utm_medium=api&utm_source=6ca94df0",
       "created": "2026-12-03T17:38:21Z",
       "salary_min": null,
       "salary_max": null,
@@ -4023,7 +3947,7 @@
       "title": "Sourcing Commodity Manager",
       "location": "Toronto, Ontario",
       "description": "Job Description Job Description At Armstrong Fluid Technology, we are at the forefront of innovation in fluid-flow technology. With more than 1,400 colleagues worldwide, eight manufacturing facilities, and operations spanning four continents, we are committed to engineering smarter solutions that improve building performance and help safeguard our planet. We are looking for an experienced Sourcing Commodity Manager to lead strategic sourcing activities across our North American operations, with…",
-      "url": "https://www.adzuna.ca/land/ad/5999899299?se=fuePIo348RG3PfoSkuutvw&utm_medium=api&utm_source=6ca94df0&v=C4391BFD9F2AD7A3B94D8C34A6C9B59BE7C56603",
+      "url": "https://www.adzuna.ca/land/ad/5999899299?se=NtAX1Sn58RGtOoWdJ2dJuA&utm_medium=api&utm_source=6ca94df0&v=C4391BFD9F2AD7A3B94D8C34A6C9B59BE7C56603",
       "created": "2026-12-11T11:37:28Z",
       "salary_min": 95000,
       "salary_max": 95000,
@@ -4122,11 +4046,11 @@
         "TF-IDF x0.80",
         "Offering adjusted 3.4/5",
         "TF-IDF career 0.01",
-        "TF-IDF role 0.01",
+        "TF-IDF role 0.00",
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0043,
+      "tfidf_similarity": 0.0042,
       "key": "Adzuna:5994784034",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -4237,7 +4161,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0026,
+      "tfidf_similarity": 0.0027,
       "key": "Adzuna:5974890736",
       "first_seen": "2026-11-22T22:58:55.729144+00:00",
       "is_new": false
@@ -4314,7 +4238,7 @@
         "TF-IDF career 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0233,
+      "tfidf_similarity": 0.0237,
       "key": "Adzuna:5819852413",
       "first_seen": "2026-09-14T21:11:51.086403+00:00",
       "is_new": false
@@ -4354,7 +4278,7 @@
         "TF-IDF career 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0185,
+      "tfidf_similarity": 0.0189,
       "key": "Adzuna:5973921717",
       "first_seen": "2026-11-21T22:36:53.501602+00:00",
       "is_new": false
@@ -4474,7 +4398,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0369,
+      "tfidf_similarity": 0.037,
       "key": "Adzuna:5971720407",
       "first_seen": "2026-11-20T23:29:54.860881+00:00",
       "is_new": false
@@ -4515,7 +4439,7 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0265,
+      "tfidf_similarity": 0.0263,
       "key": "Adzuna:5966737232",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -4595,7 +4519,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0182,
+      "tfidf_similarity": 0.0181,
       "key": "Adzuna:5987844312",
       "first_seen": "2026-12-03T19:09:52.407887+00:00",
       "is_new": false
@@ -4634,7 +4558,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0185,
+      "tfidf_similarity": 0.0184,
       "key": "Adzuna:5992338230",
       "first_seen": "2026-12-06T23:45:21.665779+00:00",
       "is_new": false
@@ -4673,9 +4597,48 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0187,
+      "tfidf_similarity": 0.0186,
       "key": "Adzuna:5986180222",
       "first_seen": "2026-12-06T23:45:21.665779+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6003676093",
+      "company": "Schaeffler",
+      "title": "Single-function Grinding Operator (Segment 1; Aerospace)",
+      "location": "Stratford, Perth region",
+      "description": "Are you looking for a dynamic, team-based company with opportunity for development? If so, look no further! Schaeffler Aerospace Canada Inc. is growing in leaps and bounds and is looking to add to its team of great, full-time employees. Schaeffler is a dynamic global technology company, and its success has been a result of its entrepreneurial spirit and long history of private ownership. Does that sound interesting to you? As a partner to all of the major automobile manufacturers, as well as ke…",
+      "url": "https://www.adzuna.ca/details/6003676093?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-14T07:54:31Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Schaeffler",
+      "search_type": "target_company",
+      "searched_target": "Schaeffler",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM + Reliability",
+      "target_equipment": [
+        "bearing",
+        "condition monitoring",
+        "rotating equipment"
+      ],
+      "score": 4.4,
+      "matched_keywords": [
+        "rotating equipment",
+        "condition monitoring",
+        "reliability",
+        "bearing",
+        "Offering 5.0/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 4.0/5",
+        "TF-IDF career 0.02"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0177,
+      "key": "Adzuna:6003676093",
+      "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
     },
     {
@@ -4714,7 +4677,7 @@
       "negative_keywords": [
         "junior"
       ],
-      "tfidf_similarity": 0.0296,
+      "tfidf_similarity": 0.0292,
       "key": "Adzuna:5997351646",
       "first_seen": "2026-12-11T08:44:55.684713+00:00",
       "is_new": false
@@ -4752,7 +4715,7 @@
         "target company"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0047,
+      "tfidf_similarity": 0.0046,
       "key": "Adzuna:5989392409",
       "first_seen": "2026-12-05T23:37:54.384813+00:00",
       "is_new": false
@@ -4948,7 +4911,7 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0163,
+      "tfidf_similarity": 0.0161,
       "key": "Adzuna:5966737539",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -4959,7 +4922,7 @@
       "title": "Outside Sales Representative - Sanitary Pumps, Valves and Hose Assemblies",
       "location": "Vaughan, York region",
       "description": "Job Description Job Description Our client is hiring an Outside Sales Representative to sell sanitary pumps, valves and hose assemblies to pharmaceutical and food and beverage manufacturing sites, mostly in the GTA. Hose assemblies are a major product line. Your sales focus is approximately 50% account management and 50% new business. Leads come from your own prospecting and cold calling, plus leads supplied by the company. Customers are pharmaceutical manufacturing sites (the majority) and foo…",
-      "url": "https://www.adzuna.ca/land/ad/5975114008?se=EC1CYoz48RGhQo_BWL-s4A&utm_medium=api&utm_source=6ca94df0&v=DA14E1887CA96054C3376178FFA067B356E781D8",
+      "url": "https://www.adzuna.ca/details/5975114008?utm_medium=api&utm_source=6ca94df0",
       "created": "2026-11-22T08:45:11Z",
       "salary_min": 80000,
       "salary_max": 100000,
@@ -5053,7 +5016,7 @@
         "Offering 4.6/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0267,
+      "tfidf_similarity": 0.0268,
       "key": "Adzuna:5997307900",
       "first_seen": "2026-12-11T08:44:55.684713+00:00",
       "is_new": false
