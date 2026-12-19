@@ -1,16 +1,179 @@
 {
-  "last_checked": "2026-12-18T21:26:23.668217+00:00",
+  "last_checked": "2026-12-19T20:43:34.838531+00:00",
   "jobs": [
     {
-      "external_id": "6009555364",
-      "company": "Toromont Cat",
-      "title": "Business Strategy & Continuous Improvement Analyst",
+      "external_id": "6010263847",
+      "company": "Canadian Industries LTD.",
+      "title": "Territory Manager",
+      "location": "Ontario, Canada",
+      "description": "Job Description Job Description Immediately Hiring! Territory Manager, Remote Ontario Starting Pay: $55,000/year Job Type: Full-Time Vacancy Status: This posting reflects an active, genuine vacancy. Must reside in Ottawa, as you will be travelling within the region. As a Territory Manager for Home Depot Canada stores in the Ottawa/Belleville, ON area, you will establish relationships with Home Depot store staff, and demonstrate your industry expertise to develop sales results for Canadian Indus…",
+      "url": "https://www.adzuna.ca/details/6010263847?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T17:52:00Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "product support sales",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": true,
+      "target_fit": 9.3,
+      "target_category": "OEM + Service",
+      "target_equipment": [
+        "compressor",
+        "blower",
+        "fan",
+        "cryogenic rotating equipment"
+      ],
+      "score": 7.5,
+      "matched_keywords": [
+        "territory manager",
+        "rotating equipment",
+        "compressor",
+        "blower",
+        "fan",
+        "territory",
+        "Offering 5.0/5",
+        "TF-IDF x0.80"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0366,
+      "key": "Adzuna:6010263847",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6010273910",
+      "company": "Sherwood Electromotion",
+      "title": "Electric Motor Assembler",
       "location": "Concord, York region",
-      "description": "This role will support complex Product Support projects and initiatives across the organization, including TCAT and TMH, utilizing continuous process improvement and change management methodologies to create sustainable operational efficiencies as well as strategic process transformation. This will include participation in assigned Product Support projects; coordination and completion of projects, establishing and meeting deadlines, monitoring project progress, and providing project status repo…",
-      "url": "https://www.adzuna.ca/details/6009555364?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-18T05:48:48Z",
-      "salary_min": 78705,
-      "salary_max": 98380,
+      "description": "Job Description Job Description What we offer: Competitive Hourly Rates based on skills and experience. Profit sharing for employees after the probationary period. Employer paid Full extended benefits coverage (Prescription drugs, Dental, Physiotherapy, etc.) Referral Program bonus up to $1500.00 Collaborative and supportive team culture. Stable company celebrating 50 years milestone Reimbursement of the following after the probation period: Safety shoes, Uniform, prescription eyeglasses and Sa…",
+      "url": "https://www.adzuna.ca/details/6010273910?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T17:55:28Z",
+      "salary_min": 39520,
+      "salary_max": 45760,
+      "source": "Adzuna",
+      "search_query": "rotating equipment",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": true,
+      "target_fit": 8.9,
+      "target_category": "Distributor + Service",
+      "target_equipment": [
+        "bearing",
+        "seal",
+        "motor",
+        "pump",
+        "power transmission"
+      ],
+      "score": 5.1,
+      "matched_keywords": [
+        "pump",
+        "bearing",
+        "distributor",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0098,
+      "key": "Adzuna:6010273910",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6010259840",
+      "company": "Sherwood Electromotion",
+      "title": "Electric Motor Winder/Rewinder",
+      "location": "Concord, York region",
+      "description": "Job Description Job Description What we offer: Competitive Hourly Rates based on skills and experience. Profit sharing for employees after the probationary period. Employer paid Full extended benefits coverage (Prescription drugs, Dental, Physiotherapy, etc.) Referral Program bonus up to $1500.00 Collaborative and supportive team culture. Stable company celebrating 50 years milestone Reimbursement of the following after the probation period: Safety shoes, Uniform, prescription eyeglasses and Sa…",
+      "url": "https://www.adzuna.ca/details/6010259840?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T17:47:24Z",
+      "salary_min": 45760,
+      "salary_max": 62400,
+      "source": "Adzuna",
+      "search_query": "rotating equipment",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": true,
+      "target_fit": 8.9,
+      "target_category": "Distributor + Service",
+      "target_equipment": [
+        "bearing",
+        "seal",
+        "motor",
+        "pump",
+        "power transmission"
+      ],
+      "score": 5.1,
+      "matched_keywords": [
+        "pump",
+        "bearing",
+        "distributor",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0097,
+      "key": "Adzuna:6010259840",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6010261005",
+      "company": "Sherwood Electromotion",
+      "title": "Frame Repair Technician",
+      "location": "Concord, York region",
+      "description": "Job Description Job Description Frame Repair Technician Sherwood Electromotion Inc. - Concord, Ontario, Canada What we offer: Competitive Hourly Rates based on skills and experience. Profit sharing for employees after the probationary period. Employer paid Full extended benefits coverage (Prescription drugs, Dental, Physiotherapy, etc.) Referral Program bonus up to $1500.00 Collaborative and supportive team culture. Stable company celebrating 50 years milestone Reimbursement of the following af…",
+      "url": "https://www.adzuna.ca/details/6010261005?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T17:48:29Z",
+      "salary_min": 39520,
+      "salary_max": 45760,
+      "source": "Adzuna",
+      "search_query": "rotating equipment",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": true,
+      "target_fit": 8.9,
+      "target_category": "Distributor + Service",
+      "target_equipment": [
+        "bearing",
+        "seal",
+        "motor",
+        "pump",
+        "power transmission"
+      ],
+      "score": 5.1,
+      "matched_keywords": [
+        "pump",
+        "bearing",
+        "distributor",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0114,
+      "key": "Adzuna:6010261005",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6011023260",
+      "company": "Toromont Cat",
+      "title": "Manager, Hydraulics Business Segment",
+      "location": "Concord, York region",
+      "description": "Toromont Reman is looking for a Manager, Hydraulics Business Segment to join our team in Concord, ON! This position is responsible for driving hydraulics growth, profitability, and operational excellence within Toromont Cat, combining strategic planning, business development, and team leadership to expand market share and strengthen customer relationships. The Manager, Hydraulics Business Segment will also collaborate with engineering and product teams, key accounts, strategic partners and Toro…",
+      "url": "https://www.adzuna.ca/details/6011023260?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-19T05:34:44Z",
+      "salary_min": 103625,
+      "salary_max": 129532,
       "source": "Adzuna",
       "search_query": "Toromont Cat",
       "search_type": "target_company",
@@ -23,33 +186,33 @@
         "power systems",
         "industrial rotating equipment"
       ],
-      "score": 5.4,
+      "score": 5.1,
       "matched_keywords": [
         "rotating equipment",
-        "product support",
+        "hydraulic",
         "industrial",
         "Offering 5.0/5",
         "TF-IDF x0.80",
         "Offering adjusted 4.0/5",
         "TF-IDF career 0.02",
-        "TF-IDF role 0.04"
+        "TF-IDF role 0.05"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0204,
-      "key": "Adzuna:6009555364",
-      "first_seen": "2026-12-18T21:26:23.668217+00:00",
+      "tfidf_similarity": 0.0199,
+      "key": "Adzuna:6011023260",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": true
     },
     {
-      "external_id": "6009545981",
+      "external_id": "6011043138",
       "company": "Toromont Cat",
-      "title": "Process Engineering Specialist",
-      "location": "Concord, York region",
-      "description": "The Process Engineering Specialist will drive automation and facility performance, program robotic systems, maintain building automation, and develop technical documentation. Initiate continuous improvement initiatives, enforce health, safety, and environmental compliance, and provide technical support to optimize shop operations and equipment reliability. Pay Type Full Time, Permanent Compensation $69,520.00 - $86,900.00 The listed base salary is just one component of our total rewards package…",
-      "url": "https://www.adzuna.ca/details/6009545981?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-18T05:42:18Z",
-      "salary_min": 69520,
-      "salary_max": 86900,
+      "title": "Rental Technician",
+      "location": "Guelph, Wellington region",
+      "description": "Toromont Cat is looking for a Rental Technician to join our team in Guelph! As the successful candidate, you will be responsible for servicing a particular line of Caterpillar equipment and components in our shop. Your day will include planning, trouble shooting and repairing, as well as, preparing necessary service reports for customers. We are looking for people who are interested in diverse product range. Our ideal candidate is an enthusiastic team player who will focus on safety and custome…",
+      "url": "https://www.adzuna.ca/details/6011043138?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-19T05:50:58Z",
+      "salary_min": 67558,
+      "salary_max": 67558,
       "source": "Adzuna",
       "search_query": "Toromont Cat",
       "search_type": "target_company",
@@ -62,33 +225,33 @@
         "power systems",
         "industrial rotating equipment"
       ],
-      "score": 5.4,
+      "score": 5.1,
       "matched_keywords": [
         "rotating equipment",
-        "reliability",
-        "technical support",
         "industrial",
         "Offering 5.0/5",
         "TF-IDF x0.80",
         "Offering adjusted 4.0/5",
-        "TF-IDF career 0.02"
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.01",
+        "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0217,
-      "key": "Adzuna:6009545981",
-      "first_seen": "2026-12-18T21:26:23.668217+00:00",
+      "tfidf_similarity": 0.0143,
+      "key": "Adzuna:6011043138",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": true
     },
     {
-      "external_id": "6009557357",
+      "external_id": "6011041025",
       "company": "Toromont Cat",
-      "title": "Parts Counterperson (Store 90)",
+      "title": "Service Supervisor",
       "location": "Concord, York region",
-      "description": "Toromont Cat is looking for a Parts Counter Person to join our team in Concord! This is a Fly in-Fly out position. The Parts Counter Person plays a vital role in customer service at our Branch as the key customer contact for advising and distributing parts and consistently providing superior service. Pay Type Full Time, Permanent Compensation $49,845.00 to $62,305.00 The listed base salary is just one component of our total rewards package, and performance-based or discretionary bonuses may be …",
-      "url": "https://www.adzuna.ca/details/6009557357?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-18T05:51:15Z",
-      "salary_min": 49845,
-      "salary_max": 62305,
+      "description": "Toromont Cat is looking for a Service Supervisor to join the team! The Service Supervisor is a main liaison for corporate initiatives, providing leadership and direction to a team of technicians, ensuring the highest quality of standards meets consistent customer satisfaction in conjunction with the operations and increased market share. Pay Type Full Time, Permanent Compensation $78,705.00 to $98,380.00 The listed base salary is just one component of our total rewards package, and performance-…",
+      "url": "https://www.adzuna.ca/details/6011041025?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-19T05:48:45Z",
+      "salary_min": 78705,
+      "salary_max": 98380,
       "source": "Adzuna",
       "search_query": "Toromont Cat",
       "search_type": "target_company",
@@ -113,172 +276,58 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0108,
-      "key": "Adzuna:6009557357",
-      "first_seen": "2026-12-18T21:26:23.668217+00:00",
+      "tfidf_similarity": 0.0105,
+      "key": "Adzuna:6011041025",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": true
     },
     {
-      "external_id": "6008857662",
-      "company": "Armstrong Fluid Technology",
-      "title": "Application Engineering Manager",
-      "location": "Toronto, Ontario",
-      "description": "Job Description Job Description At Armstrong Fluid Technology, we are at the forefront of innovation in fluid-flow technology. With more than 1,400 colleagues worldwide, eight manufacturing facilities, and operations spanning four continents, we are committed to engineering smarter solutions that improve building performance and help safeguard our planet. We are looking for an experienced Application Engineering Manager to lead and strengthen our regional Sales Enablement Centre capabilities. I…",
-      "url": "https://www.adzuna.ca/land/ad/6008857662?se=cp8PrSn78RGYCuDaAGzNBw&utm_medium=api&utm_source=6ca94df0&v=2EB36604E7BF3AA31BD584E82855333D680A5B91",
-      "created": "2026-12-17T17:47:35Z",
-      "salary_min": 120000,
-      "salary_max": 120000,
+      "external_id": "6011027825",
+      "company": "Toromont Cat",
+      "title": "Shop Technician",
+      "location": "Guelph, Wellington region",
+      "description": "Toromont Cat is looking for a Licensed Heavy Equipment Mechanic to join our team at Guelph! As the successful candidate, you will be responsible for servicing a particular line of Caterpillar equipment and components in our shop. Your day will include planning, trouble shooting and repairing, as well as, preparing necessary service reports for customers. We are looking for people who are interested in diverse product range. Our ideal candidate is an enthusiastic team player who will focus on sa…",
+      "url": "https://www.adzuna.ca/details/6011027825?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-19T05:38:12Z",
+      "salary_min": 103958,
+      "salary_max": 103958,
       "source": "Adzuna",
-      "search_query": "technical sales",
-      "search_type": "keyword",
-      "searched_target": null,
+      "search_query": "Toromont Cat",
+      "search_type": "target_company",
+      "searched_target": "Toromont Cat",
       "target_company": true,
       "target_fit": 8.5,
-      "target_category": "OEM",
+      "target_category": "OEM Dealer + Service",
       "target_equipment": [
-        "pump",
-        "fluid systems"
+        "engine",
+        "power systems",
+        "industrial rotating equipment"
       ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.08",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0187,
-      "key": "Adzuna:6008857662",
-      "first_seen": "2026-12-18T21:26:23.668217+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6009549201",
-      "company": "Armstrong Fluid Technology",
-      "title": "Infor LN Functional Consultant",
-      "location": "Scarborough, Toronto",
-      "description": "About the Role Armstrong Fluid Technology is looking for an experienced Infor LN Functional Consultant to join our global ERP team. In this role, you will play a key part in configuring, implementing, supporting, and continuously improving Infor LN across our global manufacturing, supply chain, finance, service, engineering, and corporate operations. Working closely with business stakeholders, IT teams, technical developers, solution architects, and implementation partners, you will translate b…",
-      "url": "https://www.adzuna.ca/details/6009549201?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-18T05:45:50Z",
-      "salary_min": 90000,
-      "salary_max": 105000,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.02",
-        "TF-IDF role 0.01",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0107,
-      "key": "Adzuna:6009549201",
-      "first_seen": "2026-12-18T21:26:23.668217+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6008596141",
-      "company": "Armstrong Fluid Technology",
-      "title": "Portfolio & Product Management Specialist",
-      "location": "Toronto, Ontario",
-      "description": "Job Description Job Description At Armstrong Fluid Technology, we are at the forefront of innovation in fluid-flow technology. With more than 1,400 colleagues worldwide, eight manufacturing facilities, and operations spanning four continents, we are committed to engineering smarter solutions that improve building performance and help safeguard our planet. We are looking for an analytical and improvement-oriented Portfolio & Product Management Specialist to join our team. In this role, you will …",
-      "url": "https://www.adzuna.ca/details/6008596141?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-17T11:51:16Z",
-      "salary_min": 80000,
-      "salary_max": 95000,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.05",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0104,
-      "key": "Adzuna:6008596141",
-      "first_seen": "2026-12-18T21:26:23.668217+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6008138939",
-      "company": "Alfa Laval Spiral",
-      "title": "Strategic Planning and Insights Manager",
-      "location": "Scarborough, Toronto",
-      "description": "At Alfa Laval, we always go that extra mile to overcome the toughest challenges. Our driving force is to accelerate success for our customers, people and planet. You can only achieve that by having dedicated people with a curious mind. Curiosity is the spark behind great ideas. And great ideas drive progress. As a member of our team, you thrive in a truly diverse and inclusive workplace based on care and empowerment. You are here to make a difference. Constantly building bridges to the future w…",
-      "url": "https://www.adzuna.ca/details/6008138939?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-17T05:54:15Z",
-      "salary_min": 130000,
-      "salary_max": 150000,
-      "source": "Adzuna",
-      "search_query": "Alfa Laval",
-      "search_type": "target_company",
-      "searched_target": "Alfa Laval",
-      "target_company": true,
-      "target_fit": 9.0,
-      "target_category": "Process / Rotating Equipment",
-      "target_equipment": [
-        "pump",
-        "separator",
-        "process equipment"
-      ],
-      "score": 4.5,
+      "score": 5.1,
       "matched_keywords": [
         "rotating equipment",
-        "pump",
-        "process equipment",
+        "industrial",
         "Offering 5.0/5",
         "TF-IDF x0.80",
         "Offering adjusted 4.0/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.01"
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.01",
+        "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0128,
-      "key": "Adzuna:6008138939",
-      "first_seen": "2026-12-18T21:26:23.668217+00:00",
+      "tfidf_similarity": 0.015,
+      "key": "Adzuna:6011027825",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": true
     },
     {
-      "external_id": "6008859796",
+      "external_id": "6010611067",
       "company": "Armstrong Fluid Technology",
-      "title": "Program Manager, Business Systems (Agile/SAFe Delivery)",
+      "title": "Manager, Performance & Talent",
       "location": "Toronto, Ontario",
-      "description": "Job Description Job Description The Program Manager, Business Systems is responsible for coordinating, aligning, and enabling delivery of enterprise business systems initiatives, including product selection software, configurator platforms, PLM systems, and related digital tools. This role does not own the product or solution roadmap. Instead, the Program Manager ensures roadmap execution, delivery coordination, dependency management, and alignment across teams and stakeholders to achieve commi…",
-      "url": "https://www.adzuna.ca/details/6008859796?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-17T17:49:22Z",
+      "description": "Job Description Job Description Imagine working at the forefront of innovation in fluid-flow technology, with over 1,600 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. This role leads the design, implemen…",
+      "url": "https://www.adzuna.ca/details/6010611067?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T23:55:20Z",
       "salary_min": null,
       "salary_max": null,
       "source": "Adzuna",
@@ -292,21 +341,325 @@
         "pump",
         "fluid systems"
       ],
-      "score": 3.9,
+      "score": 4.6,
       "matched_keywords": [
         "pump",
-        "alignment",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.00",
+        "TF-IDF role 0.02",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0045,
+      "key": "Adzuna:6010611067",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6010261735",
+      "company": "John Crane",
+      "title": "CNC Machinist (Rotating Shift)",
+      "location": "Hamilton, Hamilton region",
+      "description": "Job Description Job Description Company Description John Crane, a business of Smiths Group, is a global leader in mission-critical flow control solutions for energy and process industries that enable efficient and sustainable operations. Our products include mechanical seals and systems, couplings, bearings, filtration systems, and predictive digital monitoring technologies. We have a global network of more than 200 sites in over 50 countries and employ more than 6,000 people worldwide. We part…",
+      "url": "https://www.adzuna.ca/details/6010261735?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T17:49:54Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "John Crane",
+      "search_type": "target_company",
+      "searched_target": "John Crane",
+      "target_company": true,
+      "target_fit": 8.7,
+      "target_category": "OEM + Service",
+      "target_equipment": [
+        "mechanical seal",
+        "coupling",
+        "filtration",
+        "rotating equipment"
+      ],
+      "score": 4.5,
+      "matched_keywords": [
+        "rotating equipment",
+        "mechanical seal",
+        "mechanical seals",
+        "bearing",
+        "bearings",
+        "Offering 5.0/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 4.0/5"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0364,
+      "key": "Adzuna:6010261735",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6010260979",
+      "company": "Sherwood Electromotion",
+      "title": "Junior Machinist",
+      "location": "Concord, York region",
+      "description": "Job Description Job Description What we offer: Competitive Hourly Rates based on skills and experience. Profit sharing for employees after the probationary period. Employer paid Full extended benefits coverage (Prescription drugs, Dental, Physiotherapy, etc.) Referral Program bonus up to $1500.00 Collaborative and supportive team culture. Stable company celebrating 50 years milestone Reimbursement of the following after the probation period: Safety shoes, Uniform, prescription eyeglasses and Sa…",
+      "url": "https://www.adzuna.ca/details/6010260979?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T17:48:29Z",
+      "salary_min": 45760,
+      "salary_max": 58240,
+      "source": "Adzuna",
+      "search_query": "rotating equipment",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": true,
+      "target_fit": 8.9,
+      "target_category": "Distributor + Service",
+      "target_equipment": [
+        "bearing",
+        "seal",
+        "motor",
+        "pump",
+        "power transmission"
+      ],
+      "score": 4.1,
+      "matched_keywords": [
+        "pump",
+        "bearing",
+        "distributor",
         "Offering 4.4/5",
         "TF-IDF x0.80",
         "Offering adjusted 3.5/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.00"
+      ],
+      "negative_keywords": [
+        "junior"
+      ],
+      "tfidf_similarity": 0.01,
+      "key": "Adzuna:6010260979",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6010265190",
+      "company": "Sherwood Electromotion",
+      "title": "Junior Painter",
+      "location": "Concord, York region",
+      "description": "Job Description Job Description What we offer: Competitive Hourly Rates based on skills and experience. Profit sharing for employees after the probationary period. Employer paid Full extended benefits coverage (Prescription drugs, Dental, Physiotherapy, etc.) Referral Program bonus up to $1500.00 Collaborative and supportive team culture. Stable company celebrating 50 years milestone Reimbursement of the following after the probation period: Safety shoes, Uniform, prescription eyeglasses and Sa…",
+      "url": "https://www.adzuna.ca/details/6010265190?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T17:52:53Z",
+      "salary_min": 39520,
+      "salary_max": 45760,
+      "source": "Adzuna",
+      "search_query": "rotating equipment",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": true,
+      "target_fit": 8.9,
+      "target_category": "Distributor + Service",
+      "target_equipment": [
+        "bearing",
+        "seal",
+        "motor",
+        "pump",
+        "power transmission"
+      ],
+      "score": 4.1,
+      "matched_keywords": [
+        "pump",
+        "bearing",
+        "distributor",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.00"
+      ],
+      "negative_keywords": [
+        "junior"
+      ],
+      "tfidf_similarity": 0.0099,
+      "key": "Adzuna:6010265190",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6009471731",
+      "company": "Xylem",
+      "title": "Customer Support Specialist",
+      "location": "Sudbury region, Ontario",
+      "description": "Hybrid Nisku Saskatoon Winnipeg Calgary Sudbury Full time R51419 Xylem is a Fortune 500 global water solutions company dedicated to advancing sustainable impact and empowering the people who make water work every day. As a leading water technology company with 23,000 employees operating in over 150 countries, Xylem is at the forefront of addressing the world's most critical water challenges. We invite passionate individuals to join our team, dedicated to exceeding customer expectations through …",
+      "url": "https://www.adzuna.ca/details/6009471731?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T04:45:03Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Xylem",
+      "search_type": "target_company",
+      "searched_target": "Xylem",
+      "target_company": true,
+      "target_fit": 8.9,
+      "target_category": "OEM + Service",
+      "target_equipment": [
+        "pump",
+        "water systems"
+      ],
+      "score": 3.9,
+      "matched_keywords": [
+        "pump",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
         "TF-IDF career 0.01",
-        "TF-IDF role 0.06",
-        "TF-IDF technical 0.01"
+        "TF-IDF role 0.02",
+        "TF-IDF technical 0.00",
+        "target company"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0174,
-      "key": "Adzuna:6008859796",
-      "first_seen": "2026-12-18T21:26:23.668217+00:00",
+      "tfidf_similarity": 0.0063,
+      "key": "Adzuna:6009471731",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6009959250",
+      "company": "Hillmar Industries Ltd.",
+      "title": "Technical Sales Manager",
+      "location": "Delta, Leeds and Grenville",
+      "description": "Job Description Job Description Job Posting: Technical Sales Manager Industry: [Manufacturing / Engineering / Industrial Equipment] Job Type: Full-Time Reports To: CEO About the Employer: The employer is a leading provider of high-performance equipment and technical solutions, serving clients across global markets. Known for innovation, quality, and customer commitment, we deliver tailored products backed by comprehensive service and support. Position Overview: We are seeking an experienced and…",
+      "url": "https://www.adzuna.ca/land/ad/6009959250?se=3j7w3uz78RGyXvd8pZbabg&utm_medium=api&utm_source=6ca94df0&v=3EC9A7475130734989B88DA96C7E24CF82AF561E",
+      "created": "2026-12-18T11:50:25Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "technical sales",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": false,
+      "target_fit": null,
+      "target_category": "",
+      "target_equipment": [],
+      "score": 5.4,
+      "matched_keywords": [
+        "technical sales",
+        "sales manager",
+        "industrial equipment",
+        "manufacturing",
+        "industrial",
+        "Offering 3.1/5",
+        "TF-IDF x0.85",
+        "Offering adjusted 2.6/5"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0418,
+      "key": "Adzuna:6009959250",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6010264855",
+      "company": "Hire Resolve.com",
+      "title": "Mid-Senior Petrochemical Professionals",
+      "location": "Sarnia, Lake Hurron",
+      "description": "Job Description Job Description Hire Resolve is assisting petrochemical organizations in hiring experienced petrochemical professionals to support refinery, chemical, and downstream manufacturing operations across Canada. This is a multi-role opportunity spanning several functions within the sector, including plant operations, process and project engineering, reliability and maintenance, HSE and process safety, quality and laboratory functions, supply chain, and commercial/technical services. T…",
+      "url": "https://www.adzuna.ca/details/6010264855?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T17:52:40Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "rotating equipment",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": false,
+      "target_fit": null,
+      "target_category": "",
+      "target_equipment": [],
+      "score": 5.1,
+      "matched_keywords": [
+        "reliability",
+        "technical service",
+        "maintenance",
+        "refinery",
+        "petrochemical",
+        "chemical",
+        "manufacturing",
+        "Offering 4.3/5"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0299,
+      "key": "Adzuna:6010264855",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6010269416",
+      "company": "Hire Resolve.com",
+      "title": "Mid-Senior Mining Professionals",
+      "location": "Toronto, Ontario",
+      "description": "Job Description Job Description Hire Resolve is assisting mining organizations in hiring experienced mining professionals across Canada. This is a multi-role opportunity spanning several functions within the sector, including mine operations, technical services, mineral processing, maintenance and reliability, projects, and health, safety, and environment (HSE) leadership. These roles are designed for mid- to senior-level professionals and offer a clear pathway toward superintendent, manager, a…",
+      "url": "https://www.adzuna.ca/details/6010269416?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T17:54:37Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "condition monitoring",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": false,
+      "target_fit": null,
+      "target_category": "",
+      "target_equipment": [],
+      "score": 5.0,
+      "matched_keywords": [
+        "reliability",
+        "technical service",
+        "maintenance",
+        "mining",
+        "Offering 4.3/5",
+        "TF-IDF x0.75",
+        "Offering adjusted 3.2/5",
+        "TF-IDF career 0.03"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0208,
+      "key": "Adzuna:6010269416",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
+      "is_new": true
+    },
+    {
+      "external_id": "6010263435",
+      "company": "Hire Resolve.com",
+      "title": "Mid-Senior Mining Professionals",
+      "location": "Sudbury, Greater Sudbury",
+      "description": "Job Description Job Description Hire Resolve is assisting mining organizations in hiring experienced mining professionals across Canada. This is a multi-role opportunity spanning several functions within the sector, including mine operations, technical services, mineral processing, maintenance and reliability, projects, and health, safety, and environment (HSE) leadership. These roles are designed for mid- to senior-level professionals and offer a clear pathway toward superintendent, manager, a…",
+      "url": "https://www.adzuna.ca/details/6010263435?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T17:51:41Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "condition monitoring",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": false,
+      "target_fit": null,
+      "target_category": "",
+      "target_equipment": [],
+      "score": 5.0,
+      "matched_keywords": [
+        "reliability",
+        "technical service",
+        "maintenance",
+        "mining",
+        "Offering 4.3/5",
+        "TF-IDF x0.75",
+        "Offering adjusted 3.2/5",
+        "TF-IDF career 0.03"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0208,
+      "key": "Adzuna:6010263435",
+      "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": true
     },
     {
@@ -343,7 +696,7 @@
         "TF-IDF x0.85"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0429,
+      "tfidf_similarity": 0.0426,
       "key": "Adzuna:5999388811",
       "first_seen": "2026-12-12T08:59:38.444031+00:00",
       "is_new": false
@@ -383,7 +736,7 @@
         "Offering 5.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0639,
+      "tfidf_similarity": 0.0642,
       "key": "Adzuna:5832067424",
       "first_seen": "2026-11-20T00:01:57.781602+00:00",
       "is_new": false
@@ -422,7 +775,7 @@
         "TF-IDF career 0.03"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0428,
+      "tfidf_similarity": 0.043,
       "key": "Adzuna:6006191368",
       "first_seen": "2026-12-16T23:38:53.363476+00:00",
       "is_new": false
@@ -461,7 +814,7 @@
         "industrial service"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0322,
+      "tfidf_similarity": 0.0324,
       "key": "Adzuna:5944360131",
       "first_seen": "2026-10-29T22:12:55.948355+00:00",
       "is_new": false
@@ -501,7 +854,7 @@
         "aftermarket"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0458,
+      "tfidf_similarity": 0.046,
       "key": "Adzuna:5961441495",
       "first_seen": "2026-11-12T22:59:03.214497+00:00",
       "is_new": false
@@ -541,7 +894,7 @@
         "aftermarket"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0458,
+      "tfidf_similarity": 0.046,
       "key": "Adzuna:5961441488",
       "first_seen": "2026-11-12T22:59:03.214497+00:00",
       "is_new": false
@@ -581,7 +934,7 @@
         "aftermarket"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0458,
+      "tfidf_similarity": 0.046,
       "key": "Adzuna:5961441489",
       "first_seen": "2026-11-12T22:59:03.214497+00:00",
       "is_new": false
@@ -622,47 +975,9 @@
         "Offering adjusted 4.2/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0552,
+      "tfidf_similarity": 0.0551,
       "key": "Adzuna:6000295120",
       "first_seen": "2026-12-12T08:59:38.444031+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5885845311",
-      "company": "Pentair",
-      "title": "Territory Sales Manager - Pool",
-      "location": "Montréal River Harbour, Algoma",
-      "description": "Job Description: At Pentair, you will work alongside passionate problem-solvers who are committed to the future of our planet. We put our mission into practice, helping the world sustainably move, improve, and enjoy water, life's most essential resource. From our residential water filtration to industrial water management to pool products and more, our 9,000 global employees serve customers in more than 150 countries, working to help create a better world for people and the planet through smart…",
-      "url": "https://www.adzuna.ca/details/5885845311?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-09-16T04:24:52Z",
-      "salary_min": 114800,
-      "salary_max": 213300,
-      "source": "Adzuna",
-      "search_query": "Pentair",
-      "search_type": "target_company",
-      "searched_target": "Pentair",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid handling"
-      ],
-      "score": 7.6,
-      "matched_keywords": [
-        "territory sales",
-        "sales manager",
-        "pump",
-        "fluid handling",
-        "territory",
-        "industrial",
-        "Offering 4.4/5",
-        "TF-IDF x0.80"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.017,
-      "key": "Adzuna:5885845311",
-      "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
     },
     {
@@ -700,7 +1015,7 @@
         "pumps"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0528,
+      "tfidf_similarity": 0.0529,
       "key": "Adzuna:5995847532",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -739,7 +1054,7 @@
         "Offering 4.7/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0425,
+      "tfidf_similarity": 0.0424,
       "key": "Adzuna:5962886042",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -778,7 +1093,7 @@
         "TF-IDF x0.80"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0277,
+      "tfidf_similarity": 0.028,
       "key": "Adzuna:5948986529",
       "first_seen": "2026-11-01T21:29:58.421730+00:00",
       "is_new": false
@@ -817,7 +1132,7 @@
         "TF-IDF x0.80"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0301,
+      "tfidf_similarity": 0.0307,
       "key": "Adzuna:5930275325",
       "first_seen": "2026-12-18T21:26:23.668217+00:00",
       "is_new": false
@@ -856,7 +1171,7 @@
         "Offering 4.5/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0298,
+      "tfidf_similarity": 0.0296,
       "key": "Adzuna:5959468193",
       "first_seen": "2026-11-10T00:59:15.728933+00:00",
       "is_new": false
@@ -933,7 +1248,7 @@
         "Offering adjusted 3.5/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0258,
+      "tfidf_similarity": 0.0261,
       "key": "Adzuna:5998181179",
       "first_seen": "2026-12-11T08:44:55.684713+00:00",
       "is_new": false
@@ -971,7 +1286,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0125,
+      "tfidf_similarity": 0.013,
       "key": "Adzuna:5823490937",
       "first_seen": "2026-10-13T22:06:17.511590+00:00",
       "is_new": false
@@ -1009,7 +1324,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0125,
+      "tfidf_similarity": 0.013,
       "key": "Adzuna:5822089738",
       "first_seen": "2026-10-13T22:06:17.511590+00:00",
       "is_new": false
@@ -1048,7 +1363,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0185,
+      "tfidf_similarity": 0.0187,
       "key": "Adzuna:5978202711",
       "first_seen": "2026-11-27T01:17:37.603587+00:00",
       "is_new": false
@@ -1089,47 +1404,9 @@
         "Offering 4.7/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.023,
+      "tfidf_similarity": 0.0228,
       "key": "Adzuna:5974049666",
       "first_seen": "2026-11-21T22:36:53.501602+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5996576979",
-      "company": "Armstrong Fluid Technology",
-      "title": "Technical Support Supervisor",
-      "location": "Toronto, Ontario",
-      "description": "Job Description Job Description Armstrong Fluid Technology is a global leader in fluid-flow technology, designing and manufacturing innovative pumping, HVAC and building optimization solutions. With more than 1,400 employees worldwide and eight manufacturing facilities across four continents, Armstrong is committed to improving building performance, energy efficiency and sustainability. Join our team and contribute to delivering innovative solutions that help customers operate their buildings m…",
-      "url": "https://www.adzuna.ca/details/5996576979?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-09T17:36:36Z",
-      "salary_min": 100000,
-      "salary_max": 120000,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 5.4,
-      "matched_keywords": [
-        "pump",
-        "technical support",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.01"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0073,
-      "key": "Adzuna:5996576979",
-      "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
     },
     {
@@ -1167,7 +1444,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0302,
+      "tfidf_similarity": 0.0303,
       "key": "Adzuna:5980690473",
       "first_seen": "2026-11-28T00:51:51.036879+00:00",
       "is_new": false
@@ -1178,7 +1455,7 @@
       "title": "Quality Assurance Technician",
       "location": "Niagara Falls, Niagara",
       "description": "Job Description Job Description Job Purpose The Field Quality Assurance Technician supports the planning, implementation, monitoring, and continuous improvement of Hydro Tech's Quality Management System (QMS) on hydro-electric projects, including generator and turbine overhauls and intake/spill gate work. The role ensures inspections, testing, documentation, and quality controls meet internal standards, client requirements, and applicable regulatory and certification standards. Duties and Respo…",
-      "url": "https://www.adzuna.ca/details/5981846805?utm_medium=api&utm_source=6ca94df0",
+      "url": "https://www.adzuna.ca/land/ad/5981846805?se=uKt1Se378RGyXvd8pZbabg&utm_medium=api&utm_source=6ca94df0&v=8DCD0E41F5EAE1F2F52A9CF10D25BCADB823E8BF",
       "created": "2026-11-28T09:24:36Z",
       "salary_min": 66560,
       "salary_max": 93600,
@@ -1206,7 +1483,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0143,
+      "tfidf_similarity": 0.0145,
       "key": "Adzuna:5981846805",
       "first_seen": "2026-12-17T21:37:56.842021+00:00",
       "is_new": false
@@ -1245,9 +1522,87 @@
         "Offering 4.7/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0465,
+      "tfidf_similarity": 0.0466,
       "key": "Adzuna:5995837157",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6009555364",
+      "company": "Toromont Cat",
+      "title": "Business Strategy & Continuous Improvement Analyst",
+      "location": "Concord, York region",
+      "description": "This role will support complex Product Support projects and initiatives across the organization, including TCAT and TMH, utilizing continuous process improvement and change management methodologies to create sustainable operational efficiencies as well as strategic process transformation. This will include participation in assigned Product Support projects; coordination and completion of projects, establishing and meeting deadlines, monitoring project progress, and providing project status repo…",
+      "url": "https://www.adzuna.ca/details/6009555364?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T05:48:48Z",
+      "salary_min": 78705,
+      "salary_max": 98380,
+      "source": "Adzuna",
+      "search_query": "Toromont Cat",
+      "search_type": "target_company",
+      "searched_target": "Toromont Cat",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM Dealer + Service",
+      "target_equipment": [
+        "engine",
+        "power systems",
+        "industrial rotating equipment"
+      ],
+      "score": 5.4,
+      "matched_keywords": [
+        "rotating equipment",
+        "product support",
+        "industrial",
+        "Offering 5.0/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 4.0/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.04"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0203,
+      "key": "Adzuna:6009555364",
+      "first_seen": "2026-12-18T21:26:23.668217+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6009545981",
+      "company": "Toromont Cat",
+      "title": "Process Engineering Specialist",
+      "location": "Concord, York region",
+      "description": "The Process Engineering Specialist will drive automation and facility performance, program robotic systems, maintain building automation, and develop technical documentation. Initiate continuous improvement initiatives, enforce health, safety, and environmental compliance, and provide technical support to optimize shop operations and equipment reliability. Pay Type Full Time, Permanent Compensation $69,520.00 - $86,900.00 The listed base salary is just one component of our total rewards package…",
+      "url": "https://www.adzuna.ca/details/6009545981?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T05:42:18Z",
+      "salary_min": 69520,
+      "salary_max": 86900,
+      "source": "Adzuna",
+      "search_query": "Toromont Cat",
+      "search_type": "target_company",
+      "searched_target": "Toromont Cat",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM Dealer + Service",
+      "target_equipment": [
+        "engine",
+        "power systems",
+        "industrial rotating equipment"
+      ],
+      "score": 5.4,
+      "matched_keywords": [
+        "rotating equipment",
+        "reliability",
+        "technical support",
+        "industrial",
+        "Offering 5.0/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 4.0/5",
+        "TF-IDF career 0.02"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0215,
+      "key": "Adzuna:6009545981",
+      "first_seen": "2026-12-18T21:26:23.668217+00:00",
       "is_new": false
     },
     {
@@ -1284,7 +1639,7 @@
         "TF-IDF x0.80"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0237,
+      "tfidf_similarity": 0.0233,
       "key": "Adzuna:6006200379",
       "first_seen": "2026-12-16T23:38:53.363476+00:00",
       "is_new": false
@@ -1323,7 +1678,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.019,
+      "tfidf_similarity": 0.0189,
       "key": "Adzuna:5954049356",
       "first_seen": "2026-11-05T23:02:15.831442+00:00",
       "is_new": false
@@ -1401,7 +1756,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0199,
+      "tfidf_similarity": 0.0196,
       "key": "Adzuna:5982533451",
       "first_seen": "2026-12-01T08:10:15.905201+00:00",
       "is_new": false
@@ -1440,7 +1795,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.037,
+      "tfidf_similarity": 0.036,
       "key": "Adzuna:5979411893",
       "first_seen": "2026-11-27T01:17:37.603587+00:00",
       "is_new": false
@@ -1479,7 +1834,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.037,
+      "tfidf_similarity": 0.036,
       "key": "Adzuna:5978183248",
       "first_seen": "2026-11-26T01:20:11.157738+00:00",
       "is_new": false
@@ -1518,7 +1873,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0348,
+      "tfidf_similarity": 0.0338,
       "key": "Adzuna:5940272002",
       "first_seen": "2026-10-24T19:59:15.747114+00:00",
       "is_new": false
@@ -1557,7 +1912,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0165,
+      "tfidf_similarity": 0.0169,
       "key": "Adzuna:5979388124",
       "first_seen": "2026-11-27T01:17:37.603587+00:00",
       "is_new": false
@@ -1596,7 +1951,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0276,
+      "tfidf_similarity": 0.027,
       "key": "Adzuna:5983276042",
       "first_seen": "2026-12-01T08:10:15.905201+00:00",
       "is_new": false
@@ -1713,7 +2068,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0134,
+      "tfidf_similarity": 0.0132,
       "key": "Adzuna:6004341271",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
@@ -1752,7 +2107,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0143,
+      "tfidf_similarity": 0.0141,
       "key": "Adzuna:6004341260",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
@@ -1791,7 +2146,7 @@
         "TF-IDF role 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0152,
+      "tfidf_similarity": 0.0149,
       "key": "Adzuna:5993849581",
       "first_seen": "2026-12-08T05:55:15.122893+00:00",
       "is_new": false
@@ -1830,7 +2185,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0131,
+      "tfidf_similarity": 0.0129,
       "key": "Adzuna:5985456270",
       "first_seen": "2026-12-17T21:37:56.842021+00:00",
       "is_new": false
@@ -1866,10 +2221,10 @@
         "TF-IDF x0.80",
         "Offering adjusted 3.5/5",
         "TF-IDF career 0.02",
-        "TF-IDF role 0.02"
+        "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.016,
+      "tfidf_similarity": 0.0158,
       "key": "Adzuna:5993849613",
       "first_seen": "2026-12-08T05:55:15.122893+00:00",
       "is_new": false
@@ -1908,7 +2263,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0147,
+      "tfidf_similarity": 0.0145,
       "key": "Adzuna:5993849589",
       "first_seen": "2026-12-08T05:55:15.122893+00:00",
       "is_new": false
@@ -1943,11 +2298,11 @@
         "Offering 4.4/5",
         "TF-IDF x0.80",
         "Offering adjusted 3.5/5",
-        "TF-IDF career 0.02",
+        "TF-IDF career 0.01",
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0127,
+      "tfidf_similarity": 0.0126,
       "key": "Adzuna:6004341272",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
@@ -1986,7 +2341,7 @@
         "TF-IDF role 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0144,
+      "tfidf_similarity": 0.0141,
       "key": "Adzuna:5993849599",
       "first_seen": "2026-12-08T05:55:15.122893+00:00",
       "is_new": false
@@ -2025,7 +2380,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0155,
+      "tfidf_similarity": 0.0152,
       "key": "Adzuna:6004341266",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
@@ -2064,7 +2419,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0135,
+      "tfidf_similarity": 0.0134,
       "key": "Adzuna:6004341270",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
@@ -2103,7 +2458,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0205,
+      "tfidf_similarity": 0.0209,
       "key": "Adzuna:5986019980",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -2142,7 +2497,7 @@
         "TF-IDF x0.80"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0371,
+      "tfidf_similarity": 0.0372,
       "key": "Adzuna:5971470520",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -2183,7 +2538,7 @@
         "TF-IDF role 0.03"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.012,
+      "tfidf_similarity": 0.0114,
       "key": "Adzuna:5991316344",
       "first_seen": "2026-12-05T23:37:54.384813+00:00",
       "is_new": false
@@ -2224,7 +2579,7 @@
         "TF-IDF role 0.03"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0117,
+      "tfidf_similarity": 0.0111,
       "key": "Adzuna:5956776971",
       "first_seen": "2026-11-07T21:14:14.117192+00:00",
       "is_new": false
@@ -2263,7 +2618,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.018,
+      "tfidf_similarity": 0.0177,
       "key": "Adzuna:5992246427",
       "first_seen": "2026-12-06T23:45:21.665779+00:00",
       "is_new": false
@@ -2425,45 +2780,6 @@
       "is_new": false
     },
     {
-      "external_id": "5962876634",
-      "company": "Lakeside",
-      "title": "Industry Development Manager",
-      "location": "Mississauga, Peel region",
-      "description": "Lakeside Process Controls Ltd. (‘Lakeside’) is recognized as a market leader, providing complete automation solutions to a wide range of industries. Our capabilities in process management and industrial automation enable us to solve our customers’ process automation challenges, keeping their operations running safer.Our solutions range from devices that measure and relay diverse physical and chemical conditions, devices that control flow of materials, networks that transmit event-related inform…",
-      "url": "https://www.adzuna.ca/details/5962876634?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-11-12T04:46:16Z",
-      "salary_min": 5000,
-      "salary_max": 5000,
-      "source": "Adzuna",
-      "search_query": "Lakeside Process Controls",
-      "search_type": "target_company",
-      "searched_target": "Lakeside Process Controls",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "Reliability + Automation",
-      "target_equipment": [
-        "condition monitoring",
-        "vibration",
-        "asset reliability"
-      ],
-      "score": 5.1,
-      "matched_keywords": [
-        "condition monitoring",
-        "vibration",
-        "reliability",
-        "chemical",
-        "industrial",
-        "Offering 4.7/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.8/5"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.033,
-      "key": "Adzuna:5962876634",
-      "first_seen": "2026-12-16T23:38:53.363476+00:00",
-      "is_new": false
-    },
-    {
       "external_id": "5995845412",
       "company": "Lakeside",
       "title": "Reliability Technician",
@@ -2497,7 +2813,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0273,
+      "tfidf_similarity": 0.0272,
       "key": "Adzuna:5995845412",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -2614,7 +2930,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0342,
+      "tfidf_similarity": 0.0345,
       "key": "Adzuna:5968868970",
       "first_seen": "2026-12-16T23:38:53.363476+00:00",
       "is_new": false
@@ -2653,7 +2969,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0184,
+      "tfidf_similarity": 0.0189,
       "key": "Adzuna:6001182880",
       "first_seen": "2026-12-13T07:12:43.171088+00:00",
       "is_new": false
@@ -2692,7 +3008,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0182,
+      "tfidf_similarity": 0.0186,
       "key": "Adzuna:6001182837",
       "first_seen": "2026-12-13T07:12:43.171088+00:00",
       "is_new": false
@@ -2731,7 +3047,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0183,
+      "tfidf_similarity": 0.0188,
       "key": "Adzuna:6001182835",
       "first_seen": "2026-12-13T07:12:43.171088+00:00",
       "is_new": false
@@ -2770,126 +3086,9 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.031,
+      "tfidf_similarity": 0.0318,
       "key": "Adzuna:5976091937",
       "first_seen": "2026-11-24T03:37:55.500016+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5997831504",
-      "company": "Toromont Cat",
-      "title": "Apprentice Technician - Heavy Equipment",
-      "location": "Vaughan, York region",
-      "description": "Our Registered Apprentice Heavy Equipment Technicians, when not in school, will continue to learn on the job with our experienced, trusted Technicians gradually progressing to achieve a Licensed Technician opportunity. Pay Type Full Time, Permanent Compensation $34.25 - $44.04 The wage indicated is only one component of our total rewards program, and additional compensation premiums may be awarded where applicable. The listed wage is just one component of our total rewards package, and eligibil…",
-      "url": "https://www.adzuna.ca/details/5997831504?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-10T07:53:27Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Toromont Cat",
-      "search_type": "target_company",
-      "searched_target": "Toromont Cat",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM Dealer + Service",
-      "target_equipment": [
-        "engine",
-        "power systems",
-        "industrial rotating equipment"
-      ],
-      "score": 5.1,
-      "matched_keywords": [
-        "rotating equipment",
-        "industrial",
-        "Offering 5.0/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 4.0/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.00",
-        "TF-IDF technical 0.01"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0096,
-      "key": "Adzuna:5997831504",
-      "first_seen": "2026-12-11T08:44:55.684713+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5996302006",
-      "company": "Toromont Cat",
-      "title": "Communications & Brand Advisor",
-      "location": "Vaughan, York region",
-      "description": "Are you passionate about B2B marketing and enjoy turning strategies into campaigns that generate real growth? At Toromont Cat, you’ll play a key role in deploying go-to-market strategies, creating integrated campaigns, and optimizing the customer experience to support sales and business objectives. Job type: Permanent, full-time Work arrangement: Flexible across Eastern Canada (Montreal and Concord) What you can expect: Design and roll out integrated, high-impact marketing campaigns. Work close…",
-      "url": "https://www.adzuna.ca/details/5996302006?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-09T12:27:16Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Toromont Cat",
-      "search_type": "target_company",
-      "searched_target": "Toromont Cat",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM Dealer + Service",
-      "target_equipment": [
-        "engine",
-        "power systems",
-        "industrial rotating equipment"
-      ],
-      "score": 5.1,
-      "matched_keywords": [
-        "rotating equipment",
-        "industrial",
-        "Offering 5.0/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 4.0/5",
-        "TF-IDF career 0.02",
-        "TF-IDF role 0.03",
-        "TF-IDF technical 0.01"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0157,
-      "key": "Adzuna:5996302006",
-      "first_seen": "2026-12-10T07:15:03.163276+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5995856554",
-      "company": "Toromont Cat",
-      "title": "Communications & Brand Advisor",
-      "location": "Concord, York region",
-      "description": "Are you passionate about B2B marketing and enjoy turning strategies into campaigns that generate real growth? At Toromont Cat, you’ll play a key role in deploying go-to-market strategies, creating integrated campaigns, and optimizing the customer experience to support sales and business objectives. Job type: Permanent, full-time Work arrangement: Flexible across Eastern Canada (Montreal and Concord) What you can expect: Design and roll out integrated, high-impact marketing campaigns. Work close…",
-      "url": "https://www.adzuna.ca/details/5995856554?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-09T05:44:57Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Toromont Cat",
-      "search_type": "target_company",
-      "searched_target": "Toromont Cat",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM Dealer + Service",
-      "target_equipment": [
-        "engine",
-        "power systems",
-        "industrial rotating equipment"
-      ],
-      "score": 5.1,
-      "matched_keywords": [
-        "rotating equipment",
-        "industrial",
-        "Offering 5.0/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 4.0/5",
-        "TF-IDF career 0.02",
-        "TF-IDF role 0.03",
-        "TF-IDF technical 0.01"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0157,
-      "key": "Adzuna:5995856554",
-      "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
     },
     {
@@ -2965,19 +3164,19 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0127,
+      "tfidf_similarity": 0.0125,
       "key": "Adzuna:5999389205",
       "first_seen": "2026-12-12T08:59:38.444031+00:00",
       "is_new": false
     },
     {
-      "external_id": "5995855946",
+      "external_id": "6009557357",
       "company": "Toromont Cat",
-      "title": "Parts Counter Person",
-      "location": "Garden River, Algoma",
-      "description": "We are looking for a Parts Counter person to join our team in Sault Ste Marie . Your objective will be to actively participate in the support of the warehouse operations through various responsibilities. Pay Type Full Time, Permanent Compensation $49,845.00 - $62,305.00 The listed base salary is just one component of our total rewards package, and performance-based or discretionary bonuses may be available. As a Parts Counter person, YOU will experience: Working within one of the safest organiz…",
-      "url": "https://www.adzuna.ca/details/5995855946?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-09T05:43:24Z",
+      "title": "Parts Counterperson (Store 90)",
+      "location": "Concord, York region",
+      "description": "Toromont Cat is looking for a Parts Counter Person to join our team in Concord! This is a Fly in-Fly out position. The Parts Counter Person plays a vital role in customer service at our Branch as the key customer contact for advising and distributing parts and consistently providing superior service. Pay Type Full Time, Permanent Compensation $49,845.00 to $62,305.00 The listed base salary is just one component of our total rewards package, and performance-based or discretionary bonuses may be …",
+      "url": "https://www.adzuna.ca/details/6009557357?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T05:51:15Z",
       "salary_min": 49845,
       "salary_max": 62305,
       "source": "Adzuna",
@@ -2999,14 +3198,14 @@
         "Offering 5.0/5",
         "TF-IDF x0.80",
         "Offering adjusted 4.0/5",
-        "TF-IDF career 0.02",
+        "TF-IDF career 0.01",
         "TF-IDF role 0.00",
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0142,
-      "key": "Adzuna:5995855946",
-      "first_seen": "2026-12-10T07:15:03.163276+00:00",
+      "tfidf_similarity": 0.0105,
+      "key": "Adzuna:6009557357",
+      "first_seen": "2026-12-18T21:26:23.668217+00:00",
       "is_new": false
     },
     {
@@ -3039,11 +3238,11 @@
         "TF-IDF x0.80",
         "Offering adjusted 4.0/5",
         "TF-IDF career 0.03",
-        "TF-IDF role 0.02",
+        "TF-IDF role 0.01",
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0184,
+      "tfidf_similarity": 0.0183,
       "key": "Adzuna:6001182813",
       "first_seen": "2026-12-13T07:12:43.171088+00:00",
       "is_new": false
@@ -3078,11 +3277,11 @@
         "TF-IDF x0.80",
         "Offering adjusted 4.0/5",
         "TF-IDF career 0.03",
-        "TF-IDF role 0.02",
+        "TF-IDF role 0.01",
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0184,
+      "tfidf_similarity": 0.0183,
       "key": "Adzuna:6001037761",
       "first_seen": "2026-12-13T07:12:43.171088+00:00",
       "is_new": false
@@ -3117,11 +3316,11 @@
         "TF-IDF x0.80",
         "Offering adjusted 4.0/5",
         "TF-IDF career 0.03",
-        "TF-IDF role 0.02",
+        "TF-IDF role 0.01",
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0184,
+      "tfidf_similarity": 0.0183,
       "key": "Adzuna:6001036450",
       "first_seen": "2026-12-13T07:12:43.171088+00:00",
       "is_new": false
@@ -3160,7 +3359,7 @@
         "TF-IDF technical 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0199,
+      "tfidf_similarity": 0.0196,
       "key": "Adzuna:6002399560",
       "first_seen": "2026-12-14T07:17:11.555594+00:00",
       "is_new": false
@@ -3199,7 +3398,7 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0125,
+      "tfidf_similarity": 0.0122,
       "key": "Adzuna:6001024357",
       "first_seen": "2026-12-13T07:12:43.171088+00:00",
       "is_new": false
@@ -3238,7 +3437,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0167,
+      "tfidf_similarity": 0.0171,
       "key": "Adzuna:5944333788",
       "first_seen": "2026-10-28T22:00:49.844171+00:00",
       "is_new": false
@@ -3274,10 +3473,10 @@
         "Offering 5.0/5",
         "TF-IDF x0.80",
         "Offering adjusted 4.0/5",
-        "TF-IDF career 0.01"
+        "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0186,
+      "tfidf_similarity": 0.0187,
       "key": "Adzuna:5947849832",
       "first_seen": "2026-11-20T00:01:57.781602+00:00",
       "is_new": false
@@ -3316,7 +3515,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0153,
+      "tfidf_similarity": 0.0157,
       "key": "Adzuna:5972735209",
       "first_seen": "2026-11-21T22:36:53.501602+00:00",
       "is_new": false
@@ -3355,7 +3554,7 @@
         "TF-IDF career 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0143,
+      "tfidf_similarity": 0.0145,
       "key": "Adzuna:5986014501",
       "first_seen": "2026-12-03T19:09:52.407887+00:00",
       "is_new": false
@@ -3396,7 +3595,7 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0144,
+      "tfidf_similarity": 0.0141,
       "key": "Adzuna:5993849588",
       "first_seen": "2026-12-08T05:55:15.122893+00:00",
       "is_new": false
@@ -3437,9 +3636,47 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0148,
+      "tfidf_similarity": 0.0145,
       "key": "Adzuna:5993849606",
       "first_seen": "2026-12-08T05:55:15.122893+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6008857662",
+      "company": "Armstrong Fluid Technology",
+      "title": "Application Engineering Manager",
+      "location": "Toronto, Ontario",
+      "description": "Job Description Job Description At Armstrong Fluid Technology, we are at the forefront of innovation in fluid-flow technology. With more than 1,400 colleagues worldwide, eight manufacturing facilities, and operations spanning four continents, we are committed to engineering smarter solutions that improve building performance and help safeguard our planet. We are looking for an experienced Application Engineering Manager to lead and strengthen our regional Sales Enablement Centre capabilities. I…",
+      "url": "https://www.adzuna.ca/land/ad/6008857662?se=wAhote378RGyXvd8pZbabg&utm_medium=api&utm_source=6ca94df0&v=2EB36604E7BF3AA31BD584E82855333D680A5B91",
+      "created": "2026-12-17T17:47:35Z",
+      "salary_min": 120000,
+      "salary_max": 120000,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.01",
+        "TF-IDF role 0.08",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0186,
+      "key": "Adzuna:6008857662",
+      "first_seen": "2026-12-18T21:26:23.668217+00:00",
       "is_new": false
     },
     {
@@ -3475,7 +3712,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0024,
+      "tfidf_similarity": 0.0025,
       "key": "Adzuna:6003903515",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
@@ -3551,7 +3788,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0046,
+      "tfidf_similarity": 0.0045,
       "key": "Adzuna:5999899442",
       "first_seen": "2026-12-12T08:59:38.444031+00:00",
       "is_new": false
@@ -3589,7 +3826,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.008,
+      "tfidf_similarity": 0.0077,
       "key": "Adzuna:6002365623",
       "first_seen": "2026-12-14T07:17:11.555594+00:00",
       "is_new": false
@@ -3623,11 +3860,11 @@
         "TF-IDF x0.80",
         "Offering adjusted 3.4/5",
         "TF-IDF career 0.01",
-        "TF-IDF role 0.03",
+        "TF-IDF role 0.02",
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0076,
+      "tfidf_similarity": 0.0073,
       "key": "Adzuna:6001032941",
       "first_seen": "2026-12-13T07:12:43.171088+00:00",
       "is_new": false
@@ -3741,9 +3978,85 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0063,
+      "tfidf_similarity": 0.0066,
       "key": "Adzuna:6003196174",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6009549201",
+      "company": "Armstrong Fluid Technology",
+      "title": "Infor LN Functional Consultant",
+      "location": "Scarborough, Toronto",
+      "description": "About the Role Armstrong Fluid Technology is looking for an experienced Infor LN Functional Consultant to join our global ERP team. In this role, you will play a key part in configuring, implementing, supporting, and continuously improving Infor LN across our global manufacturing, supply chain, finance, service, engineering, and corporate operations. Working closely with business stakeholders, IT teams, technical developers, solution architects, and implementation partners, you will translate b…",
+      "url": "https://www.adzuna.ca/details/6009549201?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-18T05:45:50Z",
+      "salary_min": 90000,
+      "salary_max": 105000,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.01",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0105,
+      "key": "Adzuna:6009549201",
+      "first_seen": "2026-12-18T21:26:23.668217+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6008596141",
+      "company": "Armstrong Fluid Technology",
+      "title": "Portfolio & Product Management Specialist",
+      "location": "Toronto, Ontario",
+      "description": "Job Description Job Description At Armstrong Fluid Technology, we are at the forefront of innovation in fluid-flow technology. With more than 1,400 colleagues worldwide, eight manufacturing facilities, and operations spanning four continents, we are committed to engineering smarter solutions that improve building performance and help safeguard our planet. We are looking for an analytical and improvement-oriented Portfolio & Product Management Specialist to join our team. In this role, you will …",
+      "url": "https://www.adzuna.ca/details/6008596141?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-17T11:51:16Z",
+      "salary_min": 80000,
+      "salary_max": 95000,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.01",
+        "TF-IDF role 0.04",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0099,
+      "key": "Adzuna:6008596141",
+      "first_seen": "2026-12-18T21:26:23.668217+00:00",
       "is_new": false
     },
     {
@@ -3779,7 +4092,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0091,
+      "tfidf_similarity": 0.0089,
       "key": "Adzuna:6003900997",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
@@ -3866,7 +4179,7 @@
       "title": "Sourcing Commodity Manager",
       "location": "Toronto, Ontario",
       "description": "Job Description Job Description At Armstrong Fluid Technology, we are at the forefront of innovation in fluid-flow technology. With more than 1,400 colleagues worldwide, eight manufacturing facilities, and operations spanning four continents, we are committed to engineering smarter solutions that improve building performance and help safeguard our planet. We are looking for an experienced Sourcing Commodity Manager to lead strategic sourcing activities across our North American operations, with…",
-      "url": "https://www.adzuna.ca/details/5999899299?utm_medium=api&utm_source=6ca94df0",
+      "url": "https://www.adzuna.ca/land/ad/5999899299?se=wAhote378RGyXvd8pZbabg&utm_medium=api&utm_source=6ca94df0&v=C4391BFD9F2AD7A3B94D8C34A6C9B59BE7C56603",
       "created": "2026-12-11T11:37:28Z",
       "salary_min": 95000,
       "salary_max": 95000,
@@ -3893,7 +4206,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0077,
+      "tfidf_similarity": 0.0075,
       "key": "Adzuna:5999899299",
       "first_seen": "2026-12-12T08:59:38.444031+00:00",
       "is_new": false
@@ -3930,7 +4243,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.005,
+      "tfidf_similarity": 0.0051,
       "key": "Adzuna:5994550924",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -3967,7 +4280,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0071,
+      "tfidf_similarity": 0.0073,
       "key": "Adzuna:5999325076",
       "first_seen": "2026-12-12T08:59:38.444031+00:00",
       "is_new": false
@@ -4078,7 +4391,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0049,
+      "tfidf_similarity": 0.0051,
       "key": "Adzuna:5882341237",
       "first_seen": "2026-10-13T22:06:17.511590+00:00",
       "is_new": false
@@ -4117,7 +4430,7 @@
         "TF-IDF technical 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0161,
+      "tfidf_similarity": 0.0158,
       "key": "Adzuna:5995864426",
       "first_seen": "2026-12-18T21:26:23.668217+00:00",
       "is_new": false
@@ -4197,7 +4510,7 @@
         "TF-IDF career 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0184,
+      "tfidf_similarity": 0.0183,
       "key": "Adzuna:5973921717",
       "first_seen": "2026-11-21T22:36:53.501602+00:00",
       "is_new": false
@@ -4236,9 +4549,48 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0129,
+      "tfidf_similarity": 0.0128,
       "key": "Adzuna:6008650280",
       "first_seen": "2026-12-17T21:37:56.842021+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6008138939",
+      "company": "Alfa Laval Spiral",
+      "title": "Strategic Planning and Insights Manager",
+      "location": "Scarborough, Toronto",
+      "description": "At Alfa Laval, we always go that extra mile to overcome the toughest challenges. Our driving force is to accelerate success for our customers, people and planet. You can only achieve that by having dedicated people with a curious mind. Curiosity is the spark behind great ideas. And great ideas drive progress. As a member of our team, you thrive in a truly diverse and inclusive workplace based on care and empowerment. You are here to make a difference. Constantly building bridges to the future w…",
+      "url": "https://www.adzuna.ca/details/6008138939?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-17T05:54:15Z",
+      "salary_min": 130000,
+      "salary_max": 150000,
+      "source": "Adzuna",
+      "search_query": "Alfa Laval",
+      "search_type": "target_company",
+      "searched_target": "Alfa Laval",
+      "target_company": true,
+      "target_fit": 9.0,
+      "target_category": "Process / Rotating Equipment",
+      "target_equipment": [
+        "pump",
+        "separator",
+        "process equipment"
+      ],
+      "score": 4.5,
+      "matched_keywords": [
+        "rotating equipment",
+        "pump",
+        "process equipment",
+        "Offering 5.0/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 4.0/5",
+        "TF-IDF career 0.01",
+        "TF-IDF role 0.01"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0126,
+      "key": "Adzuna:6008138939",
+      "first_seen": "2026-12-18T21:26:23.668217+00:00",
       "is_new": false
     },
     {
@@ -4276,7 +4628,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0138,
+      "tfidf_similarity": 0.0137,
       "key": "Adzuna:5750933900",
       "first_seen": "2026-08-31T22:12:15.867659+00:00",
       "is_new": false
@@ -4316,49 +4668,9 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0094,
+      "tfidf_similarity": 0.0093,
       "key": "Adzuna:5988670098",
       "first_seen": "2026-12-05T00:22:57.582384+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5971720407",
-      "company": "John Crane",
-      "title": "CNC Machinist (Rotating Shift)",
-      "location": "Hamilton, Hamilton region",
-      "description": "Job Description Job Description Company Description John Crane, a business of Smiths Group, is a global leader in mission-critical flow control solutions for energy and process industries that enable efficient and sustainable operations. Our products include mechanical seals and systems, couplings, bearings, filtration systems, and predictive digital monitoring technologies. We have a global network of more than 200 sites in over 50 countries and employ more than 6,000 people worldwide. We part…",
-      "url": "https://www.adzuna.ca/details/5971720407?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-11-19T09:04:47Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "John Crane",
-      "search_type": "target_company",
-      "searched_target": "John Crane",
-      "target_company": true,
-      "target_fit": 8.7,
-      "target_category": "OEM + Service",
-      "target_equipment": [
-        "mechanical seal",
-        "coupling",
-        "filtration",
-        "rotating equipment"
-      ],
-      "score": 4.5,
-      "matched_keywords": [
-        "rotating equipment",
-        "mechanical seal",
-        "mechanical seals",
-        "bearing",
-        "bearings",
-        "Offering 5.0/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 4.0/5"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0362,
-      "key": "Adzuna:5971720407",
-      "first_seen": "2026-11-20T23:29:54.860881+00:00",
       "is_new": false
     },
     {
@@ -4397,7 +4709,7 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0263,
+      "tfidf_similarity": 0.0262,
       "key": "Adzuna:5966737232",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -4436,7 +4748,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0174,
+      "tfidf_similarity": 0.0176,
       "key": "Adzuna:5987844312",
       "first_seen": "2026-12-03T19:09:52.407887+00:00",
       "is_new": false
@@ -4475,7 +4787,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0177,
+      "tfidf_similarity": 0.0179,
       "key": "Adzuna:5992338230",
       "first_seen": "2026-12-06T23:45:21.665779+00:00",
       "is_new": false
@@ -4514,7 +4826,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.018,
+      "tfidf_similarity": 0.0182,
       "key": "Adzuna:5986180222",
       "first_seen": "2026-12-06T23:45:21.665779+00:00",
       "is_new": false
@@ -4553,7 +4865,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0171,
+      "tfidf_similarity": 0.0174,
       "key": "Adzuna:6003676093",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
@@ -4594,9 +4906,47 @@
       "negative_keywords": [
         "junior"
       ],
-      "tfidf_similarity": 0.0295,
+      "tfidf_similarity": 0.0298,
       "key": "Adzuna:5997351646",
       "first_seen": "2026-12-11T08:44:55.684713+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6008859796",
+      "company": "Armstrong Fluid Technology",
+      "title": "Program Manager, Business Systems (Agile/SAFe Delivery)",
+      "location": "Toronto, Ontario",
+      "description": "Job Description Job Description The Program Manager, Business Systems is responsible for coordinating, aligning, and enabling delivery of enterprise business systems initiatives, including product selection software, configurator platforms, PLM systems, and related digital tools. This role does not own the product or solution roadmap. Instead, the Program Manager ensures roadmap execution, delivery coordination, dependency management, and alignment across teams and stakeholders to achieve commi…",
+      "url": "https://www.adzuna.ca/details/6008859796?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-17T17:49:22Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 3.9,
+      "matched_keywords": [
+        "pump",
+        "alignment",
+        "Offering 4.4/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.5/5",
+        "TF-IDF career 0.01",
+        "TF-IDF role 0.06",
+        "TF-IDF technical 0.01"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.017,
+      "key": "Adzuna:6008859796",
+      "first_seen": "2026-12-18T21:26:23.668217+00:00",
       "is_new": false
     },
     {
@@ -4632,7 +4982,7 @@
         "target company"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0044,
+      "tfidf_similarity": 0.0045,
       "key": "Adzuna:5989392409",
       "first_seen": "2026-12-05T23:37:54.384813+00:00",
       "is_new": false
@@ -4670,7 +5020,7 @@
         "target company"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0064,
+      "tfidf_similarity": 0.0063,
       "key": "Adzuna:5990922816",
       "first_seen": "2026-12-05T23:37:54.384813+00:00",
       "is_new": false
@@ -4708,7 +5058,7 @@
         "target company"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0026,
+      "tfidf_similarity": 0.0027,
       "key": "Adzuna:5920330038",
       "first_seen": "2026-10-13T22:06:17.511590+00:00",
       "is_new": false
@@ -4781,8 +5131,8 @@
         "Offering 4.7/5",
         "TF-IDF x0.80",
         "Offering adjusted 3.8/5",
-        "TF-IDF career 0.04",
-        "TF-IDF role 0.02"
+        "TF-IDF career 0.03",
+        "TF-IDF role 0.01"
       ],
       "negative_keywords": [
         "coordinator"
@@ -4828,7 +5178,7 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0156,
+      "tfidf_similarity": 0.0158,
       "key": "Adzuna:5966737539",
       "first_seen": "2026-12-09T03:03:50.384493+00:00",
       "is_new": false
@@ -4839,7 +5189,7 @@
       "title": "Outside Sales Representative - Sanitary Pumps, Valves and Hose Assemblies",
       "location": "Vaughan, York region",
       "description": "Job Description Job Description Our client is hiring an Outside Sales Representative to sell sanitary pumps, valves and hose assemblies to pharmaceutical and food and beverage manufacturing sites, mostly in the GTA. Hose assemblies are a major product line. Your sales focus is approximately 50% account management and 50% new business. Leads come from your own prospecting and cold calling, plus leads supplied by the company. Customers are pharmaceutical manufacturing sites (the majority) and foo…",
-      "url": "https://www.adzuna.ca/details/5975114008?utm_medium=api&utm_source=6ca94df0",
+      "url": "https://www.adzuna.ca/land/ad/5975114008?se=yqrg6-z78RGyXvd8pZbabg&utm_medium=api&utm_source=6ca94df0&v=DA14E1887CA96054C3376178FFA067B356E781D8",
       "created": "2026-11-22T08:45:11Z",
       "salary_min": 80000,
       "salary_max": 100000,
@@ -4863,7 +5213,7 @@
         "new business"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0273,
+      "tfidf_similarity": 0.0279,
       "key": "Adzuna:5975114008",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -4898,7 +5248,7 @@
         "Offering 4.6/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0265,
+      "tfidf_similarity": 0.0257,
       "key": "Adzuna:5854253838",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -4933,7 +5283,7 @@
         "Offering 4.6/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0269,
+      "tfidf_similarity": 0.026,
       "key": "Adzuna:5997307900",
       "first_seen": "2026-12-11T08:44:55.684713+00:00",
       "is_new": false
@@ -4968,7 +5318,7 @@
         "Offering 4.6/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0264,
+      "tfidf_similarity": 0.0255,
       "key": "Adzuna:5991077922",
       "first_seen": "2026-12-05T23:37:54.384813+00:00",
       "is_new": false
