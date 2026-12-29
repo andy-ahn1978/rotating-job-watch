@@ -1,206 +1,55 @@
 {
-  "last_checked": "2026-12-29T01:22:35.785105+00:00",
+  "last_checked": "2026-12-29T22:57:01.054841+00:00",
   "jobs": [
     {
-      "external_id": "6022883704",
-      "company": "Hydro Tech",
-      "title": "Quality Assurance Technician",
-      "location": "Niagara Falls, Niagara",
-      "description": "Job Description Job Description Job Purpose The Field Quality Assurance Technician supports the planning, implementation, monitoring, and continuous improvement of Hydro Tech's Quality Management System (QMS) on hydro-electric projects, including generator and turbine overhauls and intake/spill gate work. The role ensures inspections, testing, documentation, and quality controls meet internal standards, client requirements, and applicable regulatory and certification standards. Duties and Respo…",
-      "url": "https://www.adzuna.ca/details/6022883704?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-27T12:24:12Z",
-      "salary_min": 66560,
-      "salary_max": 93600,
-      "source": "Adzuna",
-      "search_query": "Hydro Inc.",
-      "search_type": "target_company",
-      "searched_target": "Hydro Inc.",
-      "target_company": true,
-      "target_fit": 9.1,
-      "target_category": "Pump Aftermarket / Service",
-      "target_equipment": [
-        "pump",
-        "repair",
-        "reliability"
-      ],
-      "score": 5.4,
-      "matched_keywords": [
-        "pump",
-        "reliability",
-        "inspection",
-        "aftermarket",
-        "Offering 4.6/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.7/5",
-        "TF-IDF career 0.02"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0158,
-      "key": "Adzuna:6022883704",
-      "first_seen": "2026-12-29T01:22:35.785105+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6023524450",
-      "company": "Toromont Cat Reman",
-      "title": "Shop Machinist",
-      "location": "Concord, York region",
-      "description": "Our Machinist is responsible for the custom repair and restoration of mechanical parts and components relating to machinery repair in the workshops of the Toromont Reman division. As a Machinist, YOU will experience: Working within one of the safest organizations in the industry where your safety and well-being are our most important priority Working for the best in class equipment dealer and with the premium Caterpillar brand Opportunities to continuously Learn, Grow and Develop with our Torom…",
-      "url": "https://www.adzuna.ca/details/6023524450?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-28T06:11:20Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Toromont Cat",
-      "search_type": "target_company",
-      "searched_target": "Toromont Cat",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM Dealer + Service",
-      "target_equipment": [
-        "engine",
-        "power systems",
-        "industrial rotating equipment"
-      ],
-      "score": 5.1,
-      "matched_keywords": [
-        "rotating equipment",
-        "industrial",
-        "Offering 5.0/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 4.0/5",
-        "TF-IDF career 0.02",
-        "TF-IDF role 0.00",
-        "TF-IDF technical 0.03"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0239,
-      "key": "Adzuna:6023524450",
-      "first_seen": "2026-12-29T01:22:35.785105+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6022756171",
-      "company": "Armstrong Fluid Technology",
-      "title": "Commodity Analyst - Emerging Technology",
+      "external_id": "6024434723",
+      "company": "Air Canada",
+      "title": "Crew Productivity Manager",
       "location": "Toronto, Ontario",
-      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1,400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As part of our team, you'll be immersed in an environment that foste…",
-      "url": "https://www.adzuna.ca/details/6022756171?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-27T07:58:49Z",
+      "description": "Description Being part of Air Canada is to become part of an iconic Canadian symbol, recently ranked the best Airline in North America. Let your career take flight by joining our diverse and vibrant team at the leading edge of passenger aviation. The Crew Productivity Manager is accountable to lead attendance programs and processes, ensuring consistent application up to and including individual case handling and outcomes in order to reduce absenteeism, identify misuse of programs, reduce overal…",
+      "url": "https://www.adzuna.ca/details/6024434723?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-29T06:11:56Z",
       "salary_min": null,
       "salary_max": null,
       "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.00",
-        "TF-IDF role 0.00",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0026,
-      "key": "Adzuna:6022756171",
-      "first_seen": "2026-12-29T01:22:35.785105+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6022756166",
-      "company": "Armstrong Fluid Technology",
-      "title": "Global Partner Enablement Manager",
-      "location": "Toronto, Ontario",
-      "description": "Job Title: Global Partner Enablement Manager Location: Toronto, Canada with international travel requirements of 25-50% Reports To: Global Director, Digital Platform and Services Imagine working at the forefront of innovation in fluid-flow technology, with over 1,400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the …",
-      "url": "https://www.adzuna.ca/details/6022756166?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-27T07:58:49Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "technical sales",
+      "search_query": "reliability",
       "search_type": "keyword",
       "searched_target": null,
       "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
+      "target_fit": 9.3,
+      "target_category": "Compressed Air / Blower Sales & Service",
       "target_equipment": [
-        "pump",
-        "fluid systems"
+        "compressor",
+        "blower",
+        "compressed air",
+        "service",
+        "air audit"
       ],
       "score": 4.6,
       "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
+        "compressor",
+        "compressed air",
+        "blower",
+        "Offering 5.0/5",
         "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.00",
-        "TF-IDF role 0.02",
-        "TF-IDF technical 0.00"
+        "Offering adjusted 4.0/5",
+        "TF-IDF career 0.01",
+        "TF-IDF role 0.04"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0052,
-      "key": "Adzuna:6022756166",
-      "first_seen": "2026-12-29T01:22:35.785105+00:00",
+      "tfidf_similarity": 0.039,
+      "key": "Adzuna:6024434723",
+      "first_seen": "2026-12-29T22:57:01.054841+00:00",
       "is_new": true
     },
     {
-      "external_id": "6022756167",
+      "external_id": "6023944712",
       "company": "Armstrong Fluid Technology",
-      "title": "HR Business Partner",
+      "title": "Senior Electrical Engineer",
       "location": "Toronto, Ontario",
-      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As part of our team, you'll be immersed in an environment that fosters growth, …",
-      "url": "https://www.adzuna.ca/details/6022756167?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-27T07:58:49Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.00",
-        "TF-IDF role 0.01",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0035,
-      "key": "Adzuna:6022756167",
-      "first_seen": "2026-12-29T01:22:35.785105+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6022756172",
-      "company": "Armstrong Fluid Technology",
-      "title": "Head, Learning & Development",
-      "location": "Toronto, Ontario",
-      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1,600 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. The Head, Learning & Development leads the vision, design and delive…",
-      "url": "https://www.adzuna.ca/details/6022756172?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-27T07:58:49Z",
+      "description": "Job Description Job Description Imagine working at the forefront of innovation in fluid-flow technology, with over 1,400 colleagues across the globe and eight manufacturing facilities on four continents. Armstrong Fluid Technology is a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. In this role, you will research, design, and develop the electrical systems at the heart of a next-generation critical infrastructure p…",
+      "url": "https://www.adzuna.ca/details/6023944712?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-28T18:15:41Z",
       "salary_min": null,
       "salary_max": null,
       "source": "Adzuna",
@@ -226,199 +75,9 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0074,
-      "key": "Adzuna:6022756172",
-      "first_seen": "2026-12-29T01:22:35.785105+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6022756165",
-      "company": "Armstrong Fluid Technology",
-      "title": "Product Assembler (Afternoon Shift)",
-      "location": "Toronto, Ontario",
-      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As a member of our team, you'll dive into an environment that encoura…",
-      "url": "https://www.adzuna.ca/details/6022756165?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-27T07:58:49Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.00",
-        "TF-IDF role 0.02",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0044,
-      "key": "Adzuna:6022756165",
-      "first_seen": "2026-12-29T01:22:35.785105+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6022756169",
-      "company": "Armstrong Fluid Technology",
-      "title": "Pump Tester - Afternoon",
-      "location": "Toronto, Ontario",
-      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As a member of our team, you'll dive into an environment that encoura…",
-      "url": "https://www.adzuna.ca/details/6022756169?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-27T07:58:49Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.00",
-        "TF-IDF role 0.00",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0032,
-      "key": "Adzuna:6022756169",
-      "first_seen": "2026-12-29T01:22:35.785105+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6022869222",
-      "company": "Armstrong Fluid Technology",
-      "title": "Senior UX Designer",
-      "location": "Toronto, Ontario",
-      "description": "Job Description Job Description Imagine working at the forefront of innovation in fluid-flow technology, with over 1,400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As part of our team, you'll be immer…",
-      "url": "https://www.adzuna.ca/details/6022869222?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-27T12:16:11Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.00",
-        "TF-IDF role 0.01",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0026,
-      "key": "Adzuna:6022869222",
-      "first_seen": "2026-12-29T01:22:35.785105+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6022756168",
-      "company": "Armstrong Fluid Technology",
-      "title": "Team Lead, Pump",
-      "location": "Toronto, Ontario",
-      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative technical and marketing minds driven by a shared mission to engineer the future and safeguard our planet. As part of our team, you'll be immersed in an …",
-      "url": "https://www.adzuna.ca/details/6022756168?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-27T07:58:49Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.02",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0068,
-      "key": "Adzuna:6022756168",
-      "first_seen": "2026-12-29T01:22:35.785105+00:00",
-      "is_new": true
-    },
-    {
-      "external_id": "6022756170",
-      "company": "Armstrong Fluid Technology",
-      "title": "Test Engineering",
-      "location": "Toronto, Ontario",
-      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As a member of our team, you'll dive into an environment that encoura…",
-      "url": "https://www.adzuna.ca/details/6022756170?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-27T07:58:49Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Armstrong Fluid Technology",
-      "search_type": "target_company",
-      "searched_target": "Armstrong Fluid Technology",
-      "target_company": true,
-      "target_fit": 8.5,
-      "target_category": "OEM",
-      "target_equipment": [
-        "pump",
-        "fluid systems"
-      ],
-      "score": 4.6,
-      "matched_keywords": [
-        "pump",
-        "manufacturing",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.01",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.004,
-      "key": "Adzuna:6022756170",
-      "first_seen": "2026-12-29T01:22:35.785105+00:00",
+      "tfidf_similarity": 0.0061,
+      "key": "Adzuna:6023944712",
+      "first_seen": "2026-12-29T22:57:01.054841+00:00",
       "is_new": true
     },
     {
@@ -455,7 +114,7 @@
         "TF-IDF x0.85"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0432,
+      "tfidf_similarity": 0.0428,
       "key": "Adzuna:6021752001",
       "first_seen": "2026-12-26T21:13:51.645897+00:00",
       "is_new": false
@@ -495,7 +154,7 @@
         "Offering 5.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0643,
+      "tfidf_similarity": 0.0637,
       "key": "Adzuna:5832067424",
       "first_seen": "2026-11-20T00:01:57.781602+00:00",
       "is_new": false
@@ -534,7 +193,7 @@
         "industrial service"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0318,
+      "tfidf_similarity": 0.0317,
       "key": "Adzuna:5944360131",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -573,7 +232,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0277,
+      "tfidf_similarity": 0.0275,
       "key": "Adzuna:6020685642",
       "first_seen": "2026-12-25T22:18:59.418745+00:00",
       "is_new": false
@@ -612,7 +271,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0277,
+      "tfidf_similarity": 0.0275,
       "key": "Adzuna:6019875359",
       "first_seen": "2026-12-25T22:18:59.418745+00:00",
       "is_new": false
@@ -651,7 +310,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.021,
+      "tfidf_similarity": 0.0208,
       "key": "Adzuna:6019751458",
       "first_seen": "2026-12-24T22:21:06.906043+00:00",
       "is_new": false
@@ -691,7 +350,7 @@
         "aftermarket"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.047,
+      "tfidf_similarity": 0.0468,
       "key": "Adzuna:5961441495",
       "first_seen": "2026-11-12T22:59:03.214497+00:00",
       "is_new": false
@@ -731,7 +390,7 @@
         "aftermarket"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.047,
+      "tfidf_similarity": 0.0468,
       "key": "Adzuna:5961441488",
       "first_seen": "2026-11-12T22:59:03.214497+00:00",
       "is_new": false
@@ -771,7 +430,7 @@
         "aftermarket"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.047,
+      "tfidf_similarity": 0.0468,
       "key": "Adzuna:5961441489",
       "first_seen": "2026-11-12T22:59:03.214497+00:00",
       "is_new": false
@@ -782,7 +441,7 @@
       "title": "Technical Sales Executive",
       "location": "Dundas, Hamilton region",
       "description": "Job Description Job Description We are seeking a motivated Technical Sales Executive to promote and sell our technical products and services to commercial and industrial clients. The successful candidate will develop strong client relationships, provide technical product expertise, and drive revenue growth through strategic sales initiatives. Responsibilities Estimate costs of installing equipment Estimate or quote prices, credit or contract terms, trade-in allowances, warranties and delivery d…",
-      "url": "https://www.adzuna.ca/land/ad/6018599000?se=YowfcCYD8hGZYdK6z4Ms1g&utm_medium=api&utm_source=6ca94df0&v=D04282965A17B4DA5D34389887E908CD361CCDDC",
+      "url": "https://www.adzuna.ca/land/ad/6018599000?se=hEVER9sD8hGI87DNy_gAyQ&utm_medium=api&utm_source=6ca94df0&v=D04282965A17B4DA5D34389887E908CD361CCDDC",
       "created": "2026-12-23T12:04:56Z",
       "salary_min": null,
       "salary_max": null,
@@ -812,7 +471,7 @@
         "Offering adjusted 4.2/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0563,
+      "tfidf_similarity": 0.0544,
       "key": "Adzuna:6018599000",
       "first_seen": "2026-12-29T01:22:35.785105+00:00",
       "is_new": false
@@ -852,7 +511,7 @@
         "pumps"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0541,
+      "tfidf_similarity": 0.0533,
       "key": "Adzuna:5995847532",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -891,7 +550,7 @@
         "territory"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0307,
+      "tfidf_similarity": 0.0306,
       "key": "Adzuna:6017412376",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -930,7 +589,7 @@
         "TF-IDF x0.80"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0283,
+      "tfidf_similarity": 0.028,
       "key": "Adzuna:5948986529",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -969,7 +628,7 @@
         "TF-IDF x0.80"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0296,
+      "tfidf_similarity": 0.0294,
       "key": "Adzuna:5930275325",
       "first_seen": "2026-12-27T21:42:32.210753+00:00",
       "is_new": false
@@ -1047,7 +706,7 @@
         "TF-IDF role 0.09"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0324,
+      "tfidf_similarity": 0.0322,
       "key": "Adzuna:6012218797",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -1119,10 +778,10 @@
         "TF-IDF x0.80",
         "Offering adjusted 3.4/5",
         "TF-IDF career 0.01",
-        "TF-IDF role 0.10"
+        "TF-IDF role 0.11"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0217,
+      "tfidf_similarity": 0.0219,
       "key": "Adzuna:6019695476",
       "first_seen": "2026-12-25T22:18:59.418745+00:00",
       "is_new": false
@@ -1160,85 +819,9 @@
         "TF-IDF role 0.10"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0185,
+      "tfidf_similarity": 0.0183,
       "key": "Adzuna:6021989390",
       "first_seen": "2026-12-27T21:42:32.210753+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5823490937",
-      "company": "Xylem",
-      "title": "Digital Sales Engineer / Market Development Manager",
-      "location": "Sudbury region, Ontario",
-      "description": "Hybrid Pointe-Claire Dartmouth Mount Pearl Mississauga Sudbury Fredericton Full time R49601 Xylem is a Fortune 500 global water solutions company dedicated to advancing sustainable impact and empowering the people who make water work every day. As a leading water technology company with 23,000 employees operating in over 150 countries, Xylem is at the forefront of addressing the world's most critical water challenges. We invite passionate individuals to join our team, dedicated to exceeding cus…",
-      "url": "https://www.adzuna.ca/details/5823490937?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-08-01T02:47:16Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Xylem",
-      "search_type": "target_company",
-      "searched_target": "Xylem",
-      "target_company": true,
-      "target_fit": 8.9,
-      "target_category": "OEM + Service",
-      "target_equipment": [
-        "pump",
-        "water systems"
-      ],
-      "score": 5.9,
-      "matched_keywords": [
-        "sales engineer",
-        "pump",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.06",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0137,
-      "key": "Adzuna:5823490937",
-      "first_seen": "2026-10-13T22:06:17.511590+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5822089738",
-      "company": "Xylem",
-      "title": "Digital Sales Engineer / Market Development Manager",
-      "location": "Mississauga, Peel region",
-      "description": "Hybrid Pointe-Claire Dartmouth Mount Pearl Mississauga Sudbury Fredericton Full time R49601 Xylem is a Fortune 500 global water solutions company dedicated to advancing sustainable impact and empowering the people who make water work every day. As a leading water technology company with 23,000 employees operating in over 150 countries, Xylem is at the forefront of addressing the world's most critical water challenges. We invite passionate individuals to join our team, dedicated to exceeding cus…",
-      "url": "https://www.adzuna.ca/details/5822089738?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-07-31T02:45:43Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Xylem",
-      "search_type": "target_company",
-      "searched_target": "Xylem",
-      "target_company": true,
-      "target_fit": 8.9,
-      "target_category": "OEM + Service",
-      "target_equipment": [
-        "pump",
-        "water systems"
-      ],
-      "score": 5.9,
-      "matched_keywords": [
-        "sales engineer",
-        "pump",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.06",
-        "TF-IDF technical 0.00"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0137,
-      "key": "Adzuna:5822089738",
-      "first_seen": "2026-10-13T22:06:17.511590+00:00",
       "is_new": false
     },
     {
@@ -1275,9 +858,48 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.017,
+      "tfidf_similarity": 0.0166,
       "key": "Adzuna:5978202711",
       "first_seen": "2026-11-27T01:17:37.603587+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6022883704",
+      "company": "Hydro Tech",
+      "title": "Quality Assurance Technician",
+      "location": "Niagara Falls, Niagara",
+      "description": "Job Description Job Description Job Purpose The Field Quality Assurance Technician supports the planning, implementation, monitoring, and continuous improvement of Hydro Tech's Quality Management System (QMS) on hydro-electric projects, including generator and turbine overhauls and intake/spill gate work. The role ensures inspections, testing, documentation, and quality controls meet internal standards, client requirements, and applicable regulatory and certification standards. Duties and Respo…",
+      "url": "https://www.adzuna.ca/details/6022883704?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-27T12:24:12Z",
+      "salary_min": 66560,
+      "salary_max": 93600,
+      "source": "Adzuna",
+      "search_query": "Hydro Inc.",
+      "search_type": "target_company",
+      "searched_target": "Hydro Inc.",
+      "target_company": true,
+      "target_fit": 9.1,
+      "target_category": "Pump Aftermarket / Service",
+      "target_equipment": [
+        "pump",
+        "repair",
+        "reliability"
+      ],
+      "score": 5.4,
+      "matched_keywords": [
+        "pump",
+        "reliability",
+        "inspection",
+        "aftermarket",
+        "Offering 4.6/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.7/5",
+        "TF-IDF career 0.02"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0161,
+      "key": "Adzuna:6022883704",
+      "first_seen": "2026-12-29T01:22:35.785105+00:00",
       "is_new": false
     },
     {
@@ -1314,7 +936,7 @@
         "TF-IDF role 0.06"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0298,
+      "tfidf_similarity": 0.03,
       "key": "Adzuna:5989423486",
       "first_seen": "2026-12-25T22:18:59.418745+00:00",
       "is_new": false
@@ -1350,7 +972,7 @@
         "Offering 5.0/5",
         "TF-IDF x0.80",
         "Offering adjusted 4.0/5",
-        "TF-IDF career 0.03"
+        "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
       "tfidf_similarity": 0.0312,
@@ -1392,7 +1014,7 @@
         "TF-IDF role 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0166,
+      "tfidf_similarity": 0.0162,
       "key": "Adzuna:6012203094",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -1431,7 +1053,7 @@
         "TF-IDF x0.80"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0232,
+      "tfidf_similarity": 0.0233,
       "key": "Adzuna:6006200379",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -1470,7 +1092,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0186,
+      "tfidf_similarity": 0.0183,
       "key": "Adzuna:5954049356",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -1509,7 +1131,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0192,
+      "tfidf_similarity": 0.0194,
       "key": "Adzuna:5954052645",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -1548,7 +1170,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0188,
+      "tfidf_similarity": 0.0186,
       "key": "Adzuna:5982533451",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -1587,7 +1209,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.035,
+      "tfidf_similarity": 0.0353,
       "key": "Adzuna:5979411893",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -1626,7 +1248,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.035,
+      "tfidf_similarity": 0.0353,
       "key": "Adzuna:5978183248",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -1665,7 +1287,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0327,
+      "tfidf_similarity": 0.0329,
       "key": "Adzuna:5940272002",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -1704,7 +1326,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0258,
+      "tfidf_similarity": 0.0256,
       "key": "Adzuna:5983276042",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -1744,7 +1366,7 @@
         "TF-IDF career 0.03"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0289,
+      "tfidf_similarity": 0.0284,
       "key": "Adzuna:6018316625",
       "first_seen": "2026-12-23T22:25:37.549824+00:00",
       "is_new": false
@@ -1783,7 +1405,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0149,
+      "tfidf_similarity": 0.0148,
       "key": "Adzuna:6004341269",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
@@ -1822,7 +1444,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0204,
+      "tfidf_similarity": 0.0203,
       "key": "Adzuna:6017637172",
       "first_seen": "2026-12-23T22:25:37.549824+00:00",
       "is_new": false
@@ -1900,7 +1522,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0144,
+      "tfidf_similarity": 0.0145,
       "key": "Adzuna:6004341260",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
@@ -1939,7 +1561,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0131,
+      "tfidf_similarity": 0.013,
       "key": "Adzuna:5985456270",
       "first_seen": "2026-12-23T22:25:37.549824+00:00",
       "is_new": false
@@ -2017,7 +1639,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0151,
+      "tfidf_similarity": 0.0152,
       "key": "Adzuna:6004341266",
       "first_seen": "2026-12-15T13:35:11.208870+00:00",
       "is_new": false
@@ -2095,7 +1717,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.022,
+      "tfidf_similarity": 0.0217,
       "key": "Adzuna:5986019980",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -2134,91 +1756,9 @@
         "TF-IDF x0.80"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0383,
+      "tfidf_similarity": 0.0379,
       "key": "Adzuna:5971470520",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5991316344",
-      "company": "Architecture in Motion Inc.",
-      "title": "Practice Lead - Data & AI",
-      "location": "Mississauga, Peel region",
-      "description": "Job Description Job Description Job Title: Practice Lead – Data & AI Company: Architecture in Motion (AIM) Location: Greater Toronto Area, Canada Employment Type: Full-time Reporting To: VP, Microsoft Business Solutions The Opportunity AIM is seeking a Data & AI Practice Lead to build and lead our Microsoft-focused Data & AI practice. You will own the practice’s technical direction, delivery quality, team development, and commercial performance. The role requires deep Microsoft Fabric expertise…",
-      "url": "https://www.adzuna.ca/details/5991316344?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-05T11:39:13Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Motion Canada",
-      "search_type": "target_company",
-      "searched_target": "Motion Canada",
-      "target_company": true,
-      "target_fit": 8.9,
-      "target_category": "Distributor + Service",
-      "target_equipment": [
-        "bearing",
-        "seal",
-        "motor",
-        "pump",
-        "power transmission"
-      ],
-      "score": 5.1,
-      "matched_keywords": [
-        "pump",
-        "bearing",
-        "distributor",
-        "Offering 4.4/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.5/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.03"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0117,
-      "key": "Adzuna:5991316344",
-      "first_seen": "2026-12-05T23:37:54.384813+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5956776971",
-      "company": "Architecture in Motion Inc.",
-      "title": "Practice Lead - Data & AI",
-      "location": "Etobicoke, Toronto",
-      "description": "Job Title: Practice Lead – Data & AI Company: Architecture in Motion (AIM) Location: Greater Toronto Area, Canada Employment Type: Full-time Reporting To: VP, Microsoft Business Solutions The Opportunity AIM is seeking a Data & AI Practice Lead to build and lead our Microsoft-focused Data & AI practice. You will own the practice’s technical direction, delivery quality, team development, and commercial performance. The role requires deep Microsoft Fabric expertise, practical data science capabil…",
-      "url": "https://www.adzuna.ca/details/5956776971?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-11-07T05:02:35Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Motion Canada",
-      "search_type": "target_company",
-      "searched_target": "Motion Canada",
-      "target_company": true,
-      "target_fit": 8.9,
-      "target_category": "Distributor + Service",
-      "target_equipment": [
-        "bearing",
-        "seal",
-        "motor",
-        "pump",
-        "power transmission"
-      ],
-      "score": 5.1,
-      "matched_keywords": [
-        "pump",
-        "bearing",
-        "distributor",
-        "Offering 4.4/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.5/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.03"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0114,
-      "key": "Adzuna:5956776971",
-      "first_seen": "2026-11-07T21:14:14.117192+00:00",
       "is_new": false
     },
     {
@@ -2255,7 +1795,7 @@
         "Offering adjusted 3.6/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0214,
+      "tfidf_similarity": 0.0215,
       "key": "Adzuna:6019410379",
       "first_seen": "2026-12-24T22:21:06.906043+00:00",
       "is_new": false
@@ -2294,7 +1834,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0177,
+      "tfidf_similarity": 0.0178,
       "key": "Adzuna:6016993635",
       "first_seen": "2026-12-23T22:25:37.549824+00:00",
       "is_new": false
@@ -2333,7 +1873,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0289,
+      "tfidf_similarity": 0.0281,
       "key": "Adzuna:5971470288",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -2372,7 +1912,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0287,
+      "tfidf_similarity": 0.028,
       "key": "Adzuna:6019738078",
       "first_seen": "2026-12-24T22:21:06.906043+00:00",
       "is_new": false
@@ -2411,7 +1951,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0275,
+      "tfidf_similarity": 0.0269,
       "key": "Adzuna:5986026266",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -2450,7 +1990,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0267,
+      "tfidf_similarity": 0.026,
       "key": "Adzuna:5986003198",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -2489,7 +2029,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0279,
+      "tfidf_similarity": 0.0271,
       "key": "Adzuna:5995845412",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -2528,7 +2068,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.028,
+      "tfidf_similarity": 0.0275,
       "key": "Adzuna:5968883867",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -2567,7 +2107,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0323,
+      "tfidf_similarity": 0.0316,
       "key": "Adzuna:6019754325",
       "first_seen": "2026-12-24T22:21:06.906043+00:00",
       "is_new": false
@@ -2606,7 +2146,7 @@
         "Offering adjusted 3.8/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0263,
+      "tfidf_similarity": 0.0256,
       "key": "Adzuna:5986180329",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -2684,7 +2224,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0189,
+      "tfidf_similarity": 0.0187,
       "key": "Adzuna:6001182880",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -2723,7 +2263,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0187,
+      "tfidf_similarity": 0.0185,
       "key": "Adzuna:6001182837",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -2762,7 +2302,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0188,
+      "tfidf_similarity": 0.0186,
       "key": "Adzuna:6001182835",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -2803,7 +2343,7 @@
         "TF-IDF role 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.01,
+      "tfidf_similarity": 0.0102,
       "key": "Adzuna:6010273910",
       "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": false
@@ -2814,7 +2354,7 @@
       "title": "Electric Motor Winder/Rewinder",
       "location": "Concord, York region",
       "description": "Job Description Job Description What we offer: Competitive Hourly Rates based on skills and experience. Profit sharing for employees after the probationary period. Employer paid Full extended benefits coverage (Prescription drugs, Dental, Physiotherapy, etc.) Referral Program bonus up to $1500.00 Collaborative and supportive team culture. Stable company celebrating 50 years milestone Reimbursement of the following after the probation period: Safety shoes, Uniform, prescription eyeglasses and Sa…",
-      "url": "https://www.adzuna.ca/land/ad/6010259840?se=rHOhWCYD8hG1CfTi4yXkTQ&utm_medium=api&utm_source=6ca94df0&v=87B9D56A3C001D18D3FC207516F39427414AFA3B",
+      "url": "https://www.adzuna.ca/land/ad/6010259840?se=rImHLtsD8hGOpeqPN_hSyg&utm_medium=api&utm_source=6ca94df0&v=87B9D56A3C001D18D3FC207516F39427414AFA3B",
       "created": "2026-12-18T17:47:24Z",
       "salary_min": 45760,
       "salary_max": 62400,
@@ -2844,7 +2384,7 @@
         "TF-IDF role 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0098,
+      "tfidf_similarity": 0.0101,
       "key": "Adzuna:6010259840",
       "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": false
@@ -2885,7 +2425,7 @@
         "TF-IDF role 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0117,
+      "tfidf_similarity": 0.0119,
       "key": "Adzuna:6010261005",
       "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": false
@@ -2924,7 +2464,7 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0076,
+      "tfidf_similarity": 0.0075,
       "key": "Adzuna:6020680261",
       "first_seen": "2026-12-25T22:18:59.418745+00:00",
       "is_new": false
@@ -2963,7 +2503,7 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0076,
+      "tfidf_similarity": 0.0075,
       "key": "Adzuna:6019875360",
       "first_seen": "2026-12-24T22:21:06.906043+00:00",
       "is_new": false
@@ -3002,7 +2542,7 @@
         "TF-IDF role 0.06"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0211,
+      "tfidf_similarity": 0.0214,
       "key": "Adzuna:6011023260",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -3041,7 +2581,7 @@
         "TF-IDF role 0.03"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0155,
+      "tfidf_similarity": 0.0153,
       "key": "Adzuna:6019750678",
       "first_seen": "2026-12-24T22:21:06.906043+00:00",
       "is_new": false
@@ -3119,7 +2659,7 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0141,
+      "tfidf_similarity": 0.0139,
       "key": "Adzuna:6011043138",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -3197,9 +2737,48 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0148,
+      "tfidf_similarity": 0.0145,
       "key": "Adzuna:6011027825",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6023524450",
+      "company": "Toromont Cat Reman",
+      "title": "Shop Machinist",
+      "location": "Concord, York region",
+      "description": "Our Machinist is responsible for the custom repair and restoration of mechanical parts and components relating to machinery repair in the workshops of the Toromont Reman division. As a Machinist, YOU will experience: Working within one of the safest organizations in the industry where your safety and well-being are our most important priority Working for the best in class equipment dealer and with the premium Caterpillar brand Opportunities to continuously Learn, Grow and Develop with our Torom…",
+      "url": "https://www.adzuna.ca/details/6023524450?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-28T06:11:20Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Toromont Cat",
+      "search_type": "target_company",
+      "searched_target": "Toromont Cat",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM Dealer + Service",
+      "target_equipment": [
+        "engine",
+        "power systems",
+        "industrial rotating equipment"
+      ],
+      "score": 5.1,
+      "matched_keywords": [
+        "rotating equipment",
+        "industrial",
+        "Offering 5.0/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 4.0/5",
+        "TF-IDF career 0.02",
+        "TF-IDF role 0.00",
+        "TF-IDF technical 0.03"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0236,
+      "key": "Adzuna:6023524450",
+      "first_seen": "2026-12-29T01:22:35.785105+00:00",
       "is_new": false
     },
     {
@@ -3236,7 +2815,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.017,
+      "tfidf_similarity": 0.0168,
       "key": "Adzuna:5944333788",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -3275,7 +2854,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0209,
+      "tfidf_similarity": 0.0213,
       "key": "Adzuna:6012204506",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -3314,7 +2893,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0154,
+      "tfidf_similarity": 0.0155,
       "key": "Adzuna:5972735209",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -3353,7 +2932,7 @@
         "TF-IDF career 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0142,
+      "tfidf_similarity": 0.0143,
       "key": "Adzuna:5986014501",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -3394,9 +2973,123 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0146,
+      "tfidf_similarity": 0.0143,
       "key": "Adzuna:6013775837",
       "first_seen": "2026-12-21T23:55:18.314253+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6022756171",
+      "company": "Armstrong Fluid Technology",
+      "title": "Commodity Analyst - Emerging Technology",
+      "location": "Toronto, Ontario",
+      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1,400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As part of our team, you'll be immersed in an environment that foste…",
+      "url": "https://www.adzuna.ca/details/6022756171?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-27T07:58:49Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.00",
+        "TF-IDF role 0.00",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0027,
+      "key": "Adzuna:6022756171",
+      "first_seen": "2026-12-29T01:22:35.785105+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6022756166",
+      "company": "Armstrong Fluid Technology",
+      "title": "Global Partner Enablement Manager",
+      "location": "Toronto, Ontario",
+      "description": "Job Title: Global Partner Enablement Manager Location: Toronto, Canada with international travel requirements of 25-50% Reports To: Global Director, Digital Platform and Services Imagine working at the forefront of innovation in fluid-flow technology, with over 1,400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the …",
+      "url": "https://www.adzuna.ca/details/6022756166?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-27T07:58:49Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "technical sales",
+      "search_type": "keyword",
+      "searched_target": null,
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.00",
+        "TF-IDF role 0.02",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0053,
+      "key": "Adzuna:6022756166",
+      "first_seen": "2026-12-29T01:22:35.785105+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6022756167",
+      "company": "Armstrong Fluid Technology",
+      "title": "HR Business Partner",
+      "location": "Toronto, Ontario",
+      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As part of our team, you'll be immersed in an environment that fosters growth, …",
+      "url": "https://www.adzuna.ca/details/6022756167?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-27T07:58:49Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.00",
+        "TF-IDF role 0.01",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0036,
+      "key": "Adzuna:6022756167",
+      "first_seen": "2026-12-29T01:22:35.785105+00:00",
       "is_new": false
     },
     {
@@ -3432,9 +3125,47 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0064,
+      "tfidf_similarity": 0.0066,
       "key": "Adzuna:6020424294",
       "first_seen": "2026-12-25T22:18:59.418745+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6022756172",
+      "company": "Armstrong Fluid Technology",
+      "title": "Head, Learning & Development",
+      "location": "Toronto, Ontario",
+      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1,600 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. The Head, Learning & Development leads the vision, design and delive…",
+      "url": "https://www.adzuna.ca/details/6022756172?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-27T07:58:49Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.01",
+        "TF-IDF role 0.01",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.008,
+      "key": "Adzuna:6022756172",
+      "first_seen": "2026-12-29T01:22:35.785105+00:00",
       "is_new": false
     },
     {
@@ -3470,9 +3201,47 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0049,
+      "tfidf_similarity": 0.0051,
       "key": "Adzuna:6022756187",
       "first_seen": "2026-12-27T21:42:32.210753+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6022756165",
+      "company": "Armstrong Fluid Technology",
+      "title": "Product Assembler (Afternoon Shift)",
+      "location": "Toronto, Ontario",
+      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As a member of our team, you'll dive into an environment that encoura…",
+      "url": "https://www.adzuna.ca/details/6022756165?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-27T07:58:49Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.00",
+        "TF-IDF role 0.02",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0044,
+      "key": "Adzuna:6022756165",
+      "first_seen": "2026-12-29T01:22:35.785105+00:00",
       "is_new": false
     },
     {
@@ -3508,19 +3277,19 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0119,
+      "tfidf_similarity": 0.012,
       "key": "Adzuna:6020692464",
       "first_seen": "2026-12-25T22:18:59.418745+00:00",
       "is_new": false
     },
     {
-      "external_id": "6019409726",
+      "external_id": "6022756169",
       "company": "Armstrong Fluid Technology",
-      "title": "Program Manager, Business Systems (Agile/SAFe Delivery)",
+      "title": "Pump Tester - Afternoon",
       "location": "Toronto, Ontario",
-      "description": "Job Description Job Description At Armstrong Fluid Technology, we are at the forefront of innovation in fluid-flow technology. With more than 1,400 colleagues worldwide, eight manufacturing facilities, and operations spanning four continents, we are committed to engineering smarter solutions that improve building performance and help safeguard our planet. We are seeking an experienced Program Manager, Business Systems to coordinate and drive the execution of enterprise business systems initiati…",
-      "url": "https://www.adzuna.ca/details/6019409726?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-24T00:26:59Z",
+      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As a member of our team, you'll dive into an environment that encoura…",
+      "url": "https://www.adzuna.ca/details/6022756169?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-27T07:58:49Z",
       "salary_min": null,
       "salary_max": null,
       "source": "Adzuna",
@@ -3541,14 +3310,14 @@
         "Offering 4.3/5",
         "TF-IDF x0.80",
         "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.06",
+        "TF-IDF career 0.00",
+        "TF-IDF role 0.00",
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0118,
-      "key": "Adzuna:6019409726",
-      "first_seen": "2026-12-24T22:21:06.906043+00:00",
+      "tfidf_similarity": 0.0033,
+      "key": "Adzuna:6022756169",
+      "first_seen": "2026-12-29T01:22:35.785105+00:00",
       "is_new": false
     },
     {
@@ -3584,7 +3353,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0112,
+      "tfidf_similarity": 0.0111,
       "key": "Adzuna:6008141442",
       "first_seen": "2026-12-17T21:37:56.842021+00:00",
       "is_new": false
@@ -3622,7 +3391,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0112,
+      "tfidf_similarity": 0.0111,
       "key": "Adzuna:6006204007",
       "first_seen": "2026-12-16T23:38:53.363476+00:00",
       "is_new": false
@@ -3660,9 +3429,47 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.005,
+      "tfidf_similarity": 0.0053,
       "key": "Adzuna:6020224536",
       "first_seen": "2026-12-25T22:18:59.418745+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6022869222",
+      "company": "Armstrong Fluid Technology",
+      "title": "Senior UX Designer",
+      "location": "Toronto, Ontario",
+      "description": "Job Description Job Description Imagine working at the forefront of innovation in fluid-flow technology, with over 1,400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As part of our team, you'll be immer…",
+      "url": "https://www.adzuna.ca/details/6022869222?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-27T12:16:11Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.00",
+        "TF-IDF role 0.00",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.0027,
+      "key": "Adzuna:6022869222",
+      "first_seen": "2026-12-29T01:22:35.785105+00:00",
       "is_new": false
     },
     {
@@ -3701,6 +3508,82 @@
       "tfidf_similarity": 0.0049,
       "key": "Adzuna:6021751330",
       "first_seen": "2026-12-26T21:13:51.645897+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6022756168",
+      "company": "Armstrong Fluid Technology",
+      "title": "Team Lead, Pump",
+      "location": "Toronto, Ontario",
+      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative technical and marketing minds driven by a shared mission to engineer the future and safeguard our planet. As part of our team, you'll be immersed in an …",
+      "url": "https://www.adzuna.ca/details/6022756168?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-27T07:58:49Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.01",
+        "TF-IDF role 0.02",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.007,
+      "key": "Adzuna:6022756168",
+      "first_seen": "2026-12-29T01:22:35.785105+00:00",
+      "is_new": false
+    },
+    {
+      "external_id": "6022756170",
+      "company": "Armstrong Fluid Technology",
+      "title": "Test Engineering",
+      "location": "Toronto, Ontario",
+      "description": "Imagine working at the forefront of innovation in fluid-flow technology, with over 1400 colleagues across the globe, and contributing to a legacy of excellence that spans eight manufacturing facilities on four continents. Armstrong Fluid Technology is more than just a leader in our industry; we are a community of the brightest and most creative minds, driven by a shared mission to engineer the future and safeguard our planet. As a member of our team, you'll dive into an environment that encoura…",
+      "url": "https://www.adzuna.ca/details/6022756170?utm_medium=api&utm_source=6ca94df0",
+      "created": "2026-12-27T07:58:49Z",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Adzuna",
+      "search_query": "Armstrong Fluid Technology",
+      "search_type": "target_company",
+      "searched_target": "Armstrong Fluid Technology",
+      "target_company": true,
+      "target_fit": 8.5,
+      "target_category": "OEM",
+      "target_equipment": [
+        "pump",
+        "fluid systems"
+      ],
+      "score": 4.6,
+      "matched_keywords": [
+        "pump",
+        "manufacturing",
+        "Offering 4.3/5",
+        "TF-IDF x0.80",
+        "Offering adjusted 3.4/5",
+        "TF-IDF career 0.01",
+        "TF-IDF role 0.00",
+        "TF-IDF technical 0.00"
+      ],
+      "negative_keywords": [],
+      "tfidf_similarity": 0.004,
+      "key": "Adzuna:6022756170",
+      "first_seen": "2026-12-29T01:22:35.785105+00:00",
       "is_new": false
     },
     {
@@ -3772,7 +3655,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0071,
+      "tfidf_similarity": 0.007,
       "key": "Adzuna:5999325076",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -3809,7 +3692,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0059,
+      "tfidf_similarity": 0.0061,
       "key": "Adzuna:6018092535",
       "first_seen": "2026-12-24T22:21:06.906043+00:00",
       "is_new": false
@@ -3957,7 +3840,7 @@
         "TF-IDF technical 0.00"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.005,
+      "tfidf_similarity": 0.0049,
       "key": "Adzuna:5882341237",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -3997,7 +3880,7 @@
         "TF-IDF career 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.024,
+      "tfidf_similarity": 0.0236,
       "key": "Adzuna:5819852413",
       "first_seen": "2026-09-14T21:11:51.086403+00:00",
       "is_new": false
@@ -4037,7 +3920,7 @@
         "TF-IDF career 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0188,
+      "tfidf_similarity": 0.0183,
       "key": "Adzuna:5973921717",
       "first_seen": "2026-11-21T22:36:53.501602+00:00",
       "is_new": false
@@ -4076,7 +3959,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0115,
+      "tfidf_similarity": 0.0113,
       "key": "Adzuna:6008138939",
       "first_seen": "2026-12-18T21:26:23.668217+00:00",
       "is_new": false
@@ -4116,7 +3999,7 @@
         "TF-IDF role 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0131,
+      "tfidf_similarity": 0.0132,
       "key": "Adzuna:5750933900",
       "first_seen": "2026-08-31T22:12:15.867659+00:00",
       "is_new": false
@@ -4156,7 +4039,7 @@
         "TF-IDF technical 0.01"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0091,
+      "tfidf_similarity": 0.009,
       "key": "Adzuna:5988670098",
       "first_seen": "2026-12-05T00:22:57.582384+00:00",
       "is_new": false
@@ -4196,7 +4079,7 @@
         "Offering adjusted 4.0/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0359,
+      "tfidf_similarity": 0.0354,
       "key": "Adzuna:6010261735",
       "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": false
@@ -4237,7 +4120,7 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0267,
+      "tfidf_similarity": 0.0261,
       "key": "Adzuna:5966737232",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -4276,7 +4159,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0184,
+      "tfidf_similarity": 0.0181,
       "key": "Adzuna:5987844312",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -4315,7 +4198,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0186,
+      "tfidf_similarity": 0.0183,
       "key": "Adzuna:5992338230",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -4354,7 +4237,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0183,
+      "tfidf_similarity": 0.0181,
       "key": "Adzuna:6018316680",
       "first_seen": "2026-12-24T22:21:06.906043+00:00",
       "is_new": false
@@ -4393,7 +4276,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0189,
+      "tfidf_similarity": 0.0186,
       "key": "Adzuna:5986180222",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -4432,7 +4315,7 @@
         "TF-IDF career 0.02"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.018,
+      "tfidf_similarity": 0.0178,
       "key": "Adzuna:6003676093",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -4473,7 +4356,7 @@
       "negative_keywords": [
         "junior"
       ],
-      "tfidf_similarity": 0.03,
+      "tfidf_similarity": 0.0295,
       "key": "Adzuna:5997351646",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -4516,7 +4399,7 @@
       "negative_keywords": [
         "junior"
       ],
-      "tfidf_similarity": 0.0101,
+      "tfidf_similarity": 0.0103,
       "key": "Adzuna:6010260979",
       "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": false
@@ -4559,7 +4442,7 @@
       "negative_keywords": [
         "junior"
       ],
-      "tfidf_similarity": 0.01,
+      "tfidf_similarity": 0.0103,
       "key": "Adzuna:6010265190",
       "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": false
@@ -4601,161 +4484,9 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.025,
+      "tfidf_similarity": 0.0245,
       "key": "Adzuna:6015850642",
       "first_seen": "2026-12-21T23:55:18.314253+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5989392409",
-      "company": "Xylem",
-      "title": "ADS Application Engineering Supervisor",
-      "location": "Mississauga, Peel region",
-      "description": "Remote Charlotte, North Carolina Mississauga - Vipond Drive Full time R51601 Xylem is a Fortune 500 global water solutions company dedicated to advancing sustainable impact and empowering the people who make water work every day. As a leading water technology company with 23,000 employees operating in over 150 countries, Xylem is at the forefront of addressing the world's most critical water challenges. We invite passionate individuals to join our team, dedicated to exceeding customer expectati…",
-      "url": "https://www.adzuna.ca/details/5989392409?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-04T05:04:09Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Xylem",
-      "search_type": "target_company",
-      "searched_target": "Xylem",
-      "target_company": true,
-      "target_fit": 8.9,
-      "target_category": "OEM + Service",
-      "target_equipment": [
-        "pump",
-        "water systems"
-      ],
-      "score": 3.9,
-      "matched_keywords": [
-        "pump",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.01",
-        "TF-IDF technical 0.00",
-        "target company"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0047,
-      "key": "Adzuna:5989392409",
-      "first_seen": "2026-12-05T23:37:54.384813+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "6009471731",
-      "company": "Xylem",
-      "title": "Customer Support Specialist",
-      "location": "Sudbury region, Ontario",
-      "description": "Hybrid Nisku Saskatoon Winnipeg Calgary Sudbury Full time R51419 Xylem is a Fortune 500 global water solutions company dedicated to advancing sustainable impact and empowering the people who make water work every day. As a leading water technology company with 23,000 employees operating in over 150 countries, Xylem is at the forefront of addressing the world's most critical water challenges. We invite passionate individuals to join our team, dedicated to exceeding customer expectations through …",
-      "url": "https://www.adzuna.ca/details/6009471731?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-18T04:45:03Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Xylem",
-      "search_type": "target_company",
-      "searched_target": "Xylem",
-      "target_company": true,
-      "target_fit": 8.9,
-      "target_category": "OEM + Service",
-      "target_equipment": [
-        "pump",
-        "water systems"
-      ],
-      "score": 3.9,
-      "matched_keywords": [
-        "pump",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.02",
-        "TF-IDF technical 0.00",
-        "target company"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0068,
-      "key": "Adzuna:6009471731",
-      "first_seen": "2026-12-19T20:43:34.838531+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5990922816",
-      "company": "Xylem",
-      "title": "Customer Support Specialist",
-      "location": "Nepean, Ottawa region",
-      "description": "Hybrid Pointe-Claire Nepean Full time R51492 Xylem is a Fortune 500 global water solutions company dedicated to advancing sustainable impact and empowering the people who make water work every day. As a leading water technology company with 23,000 employees operating in over 150 countries, Xylem is at the forefront of addressing the world's most critical water challenges. We invite passionate individuals to join our team, dedicated to exceeding customer expectations through innovative and susta…",
-      "url": "https://www.adzuna.ca/details/5990922816?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-12-05T05:12:57Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Xylem",
-      "search_type": "target_company",
-      "searched_target": "Xylem",
-      "target_company": true,
-      "target_fit": 8.9,
-      "target_category": "OEM + Service",
-      "target_equipment": [
-        "pump",
-        "water systems"
-      ],
-      "score": 3.9,
-      "matched_keywords": [
-        "pump",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.01",
-        "TF-IDF role 0.02",
-        "TF-IDF technical 0.00",
-        "target company"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0069,
-      "key": "Adzuna:5990922816",
-      "first_seen": "2026-12-05T23:37:54.384813+00:00",
-      "is_new": false
-    },
-    {
-      "external_id": "5920330038",
-      "company": "Xylem",
-      "title": "Shop Technician",
-      "location": "Sudbury, Greater Sudbury",
-      "description": "Xylem is a Fortune 500 global water solutions company dedicated to advancing sustainable impact and empowering the people who make water work every day. As a leading water technology company with 23,000 employees operating in over 150 countries, Xylem is at the forefront of addressing the world's most critical water challenges. We invite passionate individuals to join our team, dedicated to exceeding customer expectations through innovative and sustainable solutions. We’re Hiring for a Shop Tec…",
-      "url": "https://www.adzuna.ca/details/5920330038?utm_medium=api&utm_source=6ca94df0",
-      "created": "2026-10-09T04:36:43Z",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Adzuna",
-      "search_query": "Xylem",
-      "search_type": "target_company",
-      "searched_target": "Xylem",
-      "target_company": true,
-      "target_fit": 8.9,
-      "target_category": "OEM + Service",
-      "target_equipment": [
-        "pump",
-        "water systems"
-      ],
-      "score": 3.9,
-      "matched_keywords": [
-        "pump",
-        "Offering 4.3/5",
-        "TF-IDF x0.80",
-        "Offering adjusted 3.4/5",
-        "TF-IDF career 0.00",
-        "TF-IDF role 0.00",
-        "TF-IDF technical 0.00",
-        "target company"
-      ],
-      "negative_keywords": [],
-      "tfidf_similarity": 0.0028,
-      "key": "Adzuna:5920330038",
-      "first_seen": "2026-10-13T22:06:17.511590+00:00",
       "is_new": false
     },
     {
@@ -4794,7 +4525,7 @@
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0244,
+      "tfidf_similarity": 0.024,
       "key": "Adzuna:5987643175",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -4830,12 +4561,12 @@
         "TF-IDF x0.80",
         "Offering adjusted 3.8/5",
         "TF-IDF career 0.02",
-        "TF-IDF role 0.02"
+        "TF-IDF role 0.01"
       ],
       "negative_keywords": [
         "coordinator"
       ],
-      "tfidf_similarity": 0.0163,
+      "tfidf_similarity": 0.016,
       "key": "Adzuna:5966737539",
       "first_seen": "2026-12-22T22:38:23.612373+00:00",
       "is_new": false
@@ -4870,7 +4601,7 @@
         "new business"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0282,
+      "tfidf_similarity": 0.028,
       "key": "Adzuna:6016088843",
       "first_seen": "2026-12-21T23:55:18.314253+00:00",
       "is_new": false
@@ -4905,7 +4636,7 @@
         "Offering 4.6/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0273,
+      "tfidf_similarity": 0.0274,
       "key": "Adzuna:5854253838",
       "first_seen": "2026-12-10T07:15:03.163276+00:00",
       "is_new": false
@@ -4940,7 +4671,7 @@
         "Offering 4.6/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0276,
+      "tfidf_similarity": 0.0277,
       "key": "Adzuna:5997307900",
       "first_seen": "2026-12-11T08:44:55.684713+00:00",
       "is_new": false
@@ -5010,7 +4741,7 @@
         "Offering 4.3/5"
       ],
       "negative_keywords": [],
-      "tfidf_similarity": 0.0292,
+      "tfidf_similarity": 0.0291,
       "key": "Adzuna:6010264855",
       "first_seen": "2026-12-19T20:43:34.838531+00:00",
       "is_new": false
